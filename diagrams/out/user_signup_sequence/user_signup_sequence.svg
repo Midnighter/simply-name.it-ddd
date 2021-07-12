@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1148.9583px" preserveAspectRatio="none" style="width:984px;height:1148px;background:#00000000;" version="1.1" viewBox="0 0 984 1148" width="984.375px" zoomAndPan="magnify"><defs/><g><rect fill="none" height="1136.6211" rx="4.1667" ry="4.1667" style="stroke:#868E96;stroke-width:1.0416666666666667;" width="226.0417" x="219.2708" y="6.25"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="82.2917" x="291.1458" y="23.0611">Application</text><rect fill="none" height="1136.6211" rx="4.1667" ry="4.1667" style="stroke:#868E96;stroke-width:1.0416666666666667;" width="314.0625" x="530.7292" y="6.25"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="55.2083" x="660.1563" y="23.0611">Domain</text><rect height="840.9831" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="327.0833" y="174.8698"/><rect height="801.4323" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="552.6042" y="214.4206"/><rect height="693.1641" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="609.8958" y="322.6888"/><rect fill="#D3D3D3" height="599.4792" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="615.1042" y="376.8229"/><rect height="747.2982" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="811.9792" y="268.5547"/><rect fill="#D3D3D3" height="520.3776" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="817.1875" y="416.3737"/><rect fill="#808080" height="93.6849" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="822.3958" y="657.8125"/><rect fill="#D3D3D3" height="441.276" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="925.5208" y="455.9245"/><rect fill="#808080" height="14.5833" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="930.7292" y="697.3633"/><rect fill="#FFFFFF" height="592.1875" rx="4.1667" ry="4.1667" style="stroke:#868E96;stroke-width:2.0833333333333335;" width="973.9583" x="3.125" y="471.5495"/><rect fill="#FFFFFF" height="224.8047" style="stroke:none;stroke-width:1.0416666666666667;" width="973.9583" x="3.125" y="838.9323"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="130.7292" x2="130.7292" y1="93.6849" y2="1081.4453"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="331.7708" x2="331.7708" y1="93.6849" y2="1081.4453"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="557.8125" x2="557.8125" y1="93.6849" y2="1081.4453"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="615.1042" x2="615.1042" y1="93.6849" y2="1081.4453"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="816.6667" x2="816.6667" y1="93.6849" y2="1081.4453"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;stroke-dasharray:5.0,5.0;" x1="930.2083" x2="930.2083" y1="93.6849" y2="1081.4453"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="63.5417" x="96.3542" y="85.5286">HTTP Port</text><path d="M109.8958,39.5508 L109.8958,64.5508 M109.8958,52.0508 L127.6042,52.0508 " fill="none" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;"/><ellipse cx="140.1042" cy="52.0508" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="63.5417" x="96.3542" y="1097.2148">HTTP Port</text><path d="M109.8958,1109.5378 L109.8958,1134.5378 M109.8958,1122.0378 L127.6042,1122.0378 " fill="none" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;"/><ellipse cx="140.1042" cy="1122.0378" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><rect height="39.5508" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.5625;fill:none;" width="134.375" x="265.1042" y="53.0924"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="109.375" x="277.6042" y="77.1952">SignUpController</text><rect height="39.5508" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.5625;fill:none;" width="134.375" x="265.1042" y="1080.4036"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="109.375" x="277.6042" y="1104.5064">SignUpController</text><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="29.1667" x="540.1042" y="85.5286">user</text><ellipse cx="557.8125" cy="52.0508" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="545.3125" x2="570.3125" y1="66.6341" y2="66.6341"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="29.1667" x="540.1042" y="1097.2148">user</text><ellipse cx="557.8125" cy="1122.0378" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="545.3125" x2="570.3125" y1="1136.6211" y2="1136.6211"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="31.25" x="596.3542" y="85.5286">spec</text><ellipse cx="615.1042" cy="52.0508" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="602.6042" x2="627.6042" y1="66.6341" y2="66.6341"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="31.25" x="596.3542" y="1097.2148">spec</text><ellipse cx="615.1042" cy="1122.0378" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="602.6042" x2="627.6042" y1="1136.6211" y2="1136.6211"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="30.2083" x="798.9583" y="85.5286">repo</text><ellipse cx="817.1875" cy="52.0508" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="804.6875" x2="829.6875" y1="66.6341" y2="66.6341"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="30.2083" x="798.9583" y="1097.2148">repo</text><ellipse cx="817.1875" cy="1122.0378" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><line style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;" x1="804.6875" x2="829.6875" y1="1136.6211" y2="1136.6211"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="55.2083" x="900" y="85.5286">SQL Port</text><path d="M909.375,39.5508 L909.375,64.5508 M909.375,52.0508 L927.0833,52.0508 " fill="none" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;"/><ellipse cx="939.5833" cy="52.0508" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><text fill="#2FA4E7" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="55.2083" x="900" y="1097.2148">SQL Port</text><path d="M909.375,1109.5378 L909.375,1134.5378 M909.375,1122.0378 L927.0833,1122.0378 " fill="none" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;"/><ellipse cx="939.5833" cy="1122.0378" rx="12.5" ry="12.5" style="stroke:#2FA4E7;stroke-width:2.0833333333333335;fill:none;"/><rect height="840.9831" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="327.0833" y="174.8698"/><rect height="801.4323" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="552.6042" y="214.4206"/><rect height="693.1641" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="609.8958" y="322.6888"/><rect fill="#D3D3D3" height="599.4792" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="615.1042" y="376.8229"/><rect height="747.2982" style="stroke:#BABDBF;stroke-width:1.0416666666666667;fill:none;" width="10.4167" x="811.9792" y="268.5547"/><rect fill="#D3D3D3" height="520.3776" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="817.1875" y="416.3737"/><rect fill="#808080" height="93.6849" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="822.3958" y="657.8125"/><rect fill="#D3D3D3" height="441.276" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="925.5208" y="455.9245"/><rect fill="#808080" height="14.5833" style="stroke:#BABDBF;stroke-width:1.0416666666666667;" width="10.4167" x="930.7292" y="697.3633"/><polygon fill="#2FA4E7" points="118.75,131.1523,129.1667,135.319,118.75,139.4857,122.9167,135.319" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="0" x2="125" y1="135.319" y2="135.319"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="85.4167" x="12.5" y="125.0793">POST /signup</text><polygon fill="#2FA4E7" points="314.5833,170.7031,325,174.8698,314.5833,179.0365,318.75,174.8698" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="131.25" x2="320.8333" y1="174.8698" y2="174.8698"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="96.875" x="143.75" y="164.6301">{email, token}</text><polygon fill="#2FA4E7" points="540.1042,210.2539,550.5208,214.4206,540.1042,218.5872,544.2708,214.4206" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="337.5" x2="546.3542" y1="214.4206" y2="214.4206"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="151.0417" x="350" y="204.1809">new User(email, token)</text><polygon fill="#2FA4E7" points="348.9583,224.8372,338.5417,229.0039,348.9583,233.1706,344.7917,229.0039" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="551.5625" y1="229.0039" y2="229.0039"/><polygon fill="#2FA4E7" points="799.4792,264.388,809.8958,268.5547,799.4792,272.7214,803.6458,268.5547" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="337.5" x2="805.7292" y1="268.5547" y2="268.5547"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="139.5833" x="350" y="258.315">new UserRepository()</text><polygon fill="#2FA4E7" points="348.9583,278.9714,338.5417,283.138,348.9583,287.3047,344.7917,283.138" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="810.9375" y1="283.138" y2="283.138"/><polygon fill="#2FA4E7" points="597.3958,318.5221,607.8125,322.6888,597.3958,326.8555,601.5625,322.6888" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="337.5" x2="603.6458" y1="322.6888" y2="322.6888"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="239.5833" x="350" y="312.4491">new UserCreationSpecification(repo)</text><polygon fill="#2FA4E7" points="348.9583,333.1055,338.5417,337.2721,348.9583,341.4388,344.7917,337.2721" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="608.8542" y1="337.2721" y2="337.2721"/><polygon fill="#2FA4E7" points="602.6042,372.6563,613.0208,376.8229,602.6042,380.9896,606.7708,376.8229" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="337.5" x2="608.8542" y1="376.8229" y2="376.8229"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="120.8333" x="350" y="366.5833">isSatisfiedBy(user)</text><polygon fill="#2FA4E7" points="804.6875,412.207,815.1042,416.3737,804.6875,420.5404,808.8542,416.3737" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="625.5208" x2="810.9375" y1="416.3737" y2="416.3737"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="151.0417" x="638.0208" y="406.134">findByEmail(user.email)</text><polygon fill="#2FA4E7" points="913.0208,451.7578,923.4375,455.9245,913.0208,460.0911,917.1875,455.9245" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="827.6042" x2="919.2708" y1="455.9245" y2="455.9245"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="59.375" x="840.1042" y="445.6848">SELECT...</text><path d="M7.2917,471.5495 L80.2083,471.5495 L80.2083,487.1745 L69.7917,497.5911 L3.125,497.5911 L3.125,475.7161 " fill="#EEEEEE" style="stroke:#868E96;stroke-width:1.0416666666666667;"/><rect fill="none" height="592.1875" rx="4.1667" ry="4.1667" style="stroke:#868E96;stroke-width:2.0833333333333335;" width="973.9583" x="3.125" y="471.5495"/><text fill="#033C73" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="19.7917" x="23.9583" y="489.4023">alt</text><text fill="#343A40" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="181.25" x="101.0417" y="490.4439">[user does not yet exist]</text><polygon fill="#2FA4E7" points="839.0625,534.9935,828.6458,539.1602,839.0625,543.3268,834.8958,539.1602" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="832.8125" x2="924.4792" y1="539.1602" y2="539.1602"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="45.8333" x="850.5208" y="528.9205">0 Rows</text><polygon fill="#2FA4E7" points="636.9792,574.5443,626.5625,578.7109,636.9792,582.8776,632.8125,578.7109" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="630.7292" x2="816.1458" y1="578.7109" y2="578.7109"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="22.9167" x="648.4375" y="568.4713">null</text><polygon fill="#2FA4E7" points="348.9583,614.0951,338.5417,618.2617,348.9583,622.4284,344.7917,618.2617" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="614.0625" y1="618.2617" y2="618.2617"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="27.0833" x="360.4167" y="608.0221">true</text><polygon fill="#2FA4E7" points="809.8958,653.6458,820.3125,657.8125,809.8958,661.9792,814.0625,657.8125" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="337.5" x2="816.1458" y1="657.8125" y2="657.8125"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="64.5833" x="350" y="647.5728">add(user)</text><polygon fill="#2FA4E7" points="918.2292,693.1966,928.6458,697.3633,918.2292,701.5299,922.3958,697.3633" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="832.8125" x2="924.4792" y1="697.3633" y2="697.3633"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="57.2917" x="845.3125" y="687.1236">INSERT...</text><polygon fill="#2FA4E7" points="844.2708,707.7799,833.8542,711.9466,844.2708,716.1133,840.1042,711.9466" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="838.0208" x2="924.4792" y1="711.9466" y2="711.9466"/><polygon fill="#2FA4E7" points="348.9583,747.3307,338.5417,751.4974,348.9583,755.6641,344.7917,751.4974" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="816.1458" y1="751.4974" y2="751.4974"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="11.4583" x="360.4167" y="741.2577">id</text><polygon fill="#2FA4E7" points="142.7083,786.8815,132.2917,791.0482,142.7083,795.2148,138.5417,791.0482" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="136.4583" x2="326.0417" y1="791.0482" y2="791.0482"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="28.125" x="154.1667" y="780.8085">{id}</text><polygon fill="#2FA4E7" points="11.4583,826.4323,1.0417,830.599,11.4583,834.7656,7.2917,830.599" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="5.2083" x2="130.2083" y1="830.599" y2="830.599"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="87.5" x="22.9167" y="820.3593">201 CREATED</text><line style="stroke:#868E96;stroke-width:1.0416666666666667;stroke-dasharray:2.0,2.0;" x1="3.125" x2="977.0833" y1="839.974" y2="839.974"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="91.6667" x="13.5417" y="856.7851">[user exists]</text><polygon fill="#2FA4E7" points="839.0625,893.0339,828.6458,897.2005,839.0625,901.3672,834.8958,897.2005" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="832.8125" x2="929.6875" y1="897.2005" y2="897.2005"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="38.5417" x="850.5208" y="886.9609">1 Row</text><polygon fill="#2FA4E7" points="636.9792,932.5846,626.5625,936.7513,636.9792,940.918,632.8125,936.7513" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="630.7292" x2="810.9375" y1="936.7513" y2="936.7513"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="11.4583" x="648.4375" y="926.5116">id</text><polygon fill="#2FA4E7" points="348.9583,972.1354,338.5417,976.3021,348.9583,980.4688,344.7917,976.3021" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="342.7083" x2="608.8542" y1="976.3021" y2="976.3021"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="31.25" x="360.4167" y="966.0624">false</text><polygon fill="#2FA4E7" points="142.7083,1011.6862,132.2917,1015.8529,142.7083,1020.0195,138.5417,1015.8529" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="136.4583" x2="331.25" y1="1015.8529" y2="1015.8529"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="51.0417" x="154.1667" y="1005.6132">{email}</text><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="807.8125" x2="826.5625" y1="1006.4779" y2="1025.2279"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="807.8125" x2="826.5625" y1="1025.2279" y2="1006.4779"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="605.7292" x2="624.4792" y1="1006.4779" y2="1025.2279"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="605.7292" x2="624.4792" y1="1025.2279" y2="1006.4779"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="548.4375" x2="567.1875" y1="1006.4779" y2="1025.2279"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="548.4375" x2="567.1875" y1="1025.2279" y2="1006.4779"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="322.9167" x2="341.6667" y1="1006.4779" y2="1025.2279"/><line style="stroke:#BABDBF;stroke-width:2.0833333333333335;" x1="322.9167" x2="341.6667" y1="1025.2279" y2="1006.4779"/><polygon fill="#2FA4E7" points="11.4583,1051.237,1.0417,1055.4036,11.4583,1059.5703,7.2917,1055.4036" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="5.2083" x2="130.2083" y1="1055.4036" y2="1055.4036"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="88.5417" x="22.9167" y="1045.164">409 CONFLICT</text><!--MD5=[104083551aa773e0abeb12baa2dfe3b3]
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+boundary "HTTP Port"
+
+box Application
+participant SignUpController
+end box
+
+box Domain
+entity user
+entity spec
+entity repo
+end box
+
+boundary "SQL Port"
+
+[-> "HTTP Port": POST /signup
+"HTTP Port" -> SignUpController : {email, token} 
+
+activate SignUpController
+
+SignUpController -> user : new User(email, token)
+activate user
+SignUpController <- user
+
+SignUpController -> repo : new UserRepository()
+activate repo
+SignUpController <- repo
+
+SignUpController -> spec : new UserCreationSpecification(repo)
+activate spec
+SignUpController <- spec
+
+SignUpController -> spec : isSatisfiedBy(user)
+activate spec #LightGray
+spec -> repo : findByEmail(user.email)
+activate repo #LightGray
+repo -> "SQL Port" : SELECT...
+activate "SQL Port" #LightGray
+
+alt user does not yet exist
+    repo <- "SQL Port" : 0 Rows
+    spec <- repo : null
+    SignUpController <- spec : true
+    SignUpController -> repo : add(user)
+    activate repo #Gray
+    repo -> "SQL Port" : INSERT...
+    activate "SQL Port" #Gray
+    repo <- "SQL Port"
+    deactivate "SQL Port"
+    SignUpController <- repo : id
+    deactivate repo
+    "HTTP Port" <- SignUpController: {id}
+    [<- "HTTP Port": 201 CREATED
+else user exists
+    repo <- "SQL Port" : 1 Row
+    deactivate "SQL Port"
+    spec <- repo : id
+    deactivate repo
+    SignUpController <- spec : false
+    deactivate spec
+    "HTTP Port" <- SignUpController: {email}
+    destroy repo
+    destroy spec
+    destroy user
+    destroy SignUpController
+    [<- "HTTP Port": 409 CONFLICT
+end
+
+deactivate SignUpController
+
+@enduml
+
+@startuml
+
+
+
+skinparam backgroundColor transparent
+skinparam useBetaStyle false
+
+
+
+
+
+
+
+skinparam defaultFontName       "Verdana"
+skinparam defaultFontSize       12
+skinparam dpi                   100
+skinparam shadowing             false
+skinparam roundcorner           8
+skinparam ParticipantPadding    40
+skinparam BoxPadding            40
+skinparam Padding               5
+skinparam ArrowColor            #868E96
+skinparam stereotype {
+    CBackgroundColor #EDF0F2
+    CBorderColor #BABDBF
+    ABackgroundColor #8FB961
+    ABorderColor $SUCCESS_DARK
+    IBackgroundColor #D2494E
+    IBorderColor $DANGER_DARK
+    EBackgroundColor #E47833
+    EBorderColor $WARNING_DARK
+    NBackgroundColor #35638F
+    NBorderColor $INFO_DARK
+}
+skinparam title {
+	FontColor	                 #2FA4E7
+	BorderColor	                 #BABDBF
+	FontSize	    	         20
+	BorderRoundCorner            8
+	BorderThickness 	         1
+	BackgroundColor              transparent
+}
+
+skinparam legend {
+	BackgroundColor transparent
+	BorderColor #BABDBF
+	FontColor #343A40
+}
+
+skinparam swimlane {
+	BorderColor #033C73
+	BorderThickness 2
+	TitleBackgroundColor  #EDF0F2-#E9ECEF
+	TitleFontColor #2FA4E7
+}
+
+
+skinparam activity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BarColor #73A839
+	StartColor #033C73
+	EndColor #033C73
+	DiamondBackgroundColor transparent
+  	DiamondBorderColor #BABDBF
+	DiamondFontColor #BABDBF
+}
+
+
+skinparam participant {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	ParticipantBorderThickness 2
+}
+
+
+skinparam actor {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam arrow {
+	Thickness 3
+	Color #2FA4E7
+	FontColor #343A40
+}
+
+
+skinparam sequence {
+	BorderColor #2FA4E7
+	TitleFontColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #2FA4E7
+	EndColor #2FA4E7
+	BoxBackgroundColor transparent
+	BoxBorderColor #868E96
+	BoxFontColor #343A40
+	LifeLineBorderColor #BABDBF
+	LifeLineBorderThickness 2
+	LifeLineBackgroundColor transparent
+	GroupBorderColor #868E96
+	GroupFontColor #343A40
+	GroupHeaderFontColor #033C73
+	DividerBackgroundColor transparent
+    DividerBorderColor #868E96
+    DividerBorderThickness 2
+    DividerFontColor #343A40
+	ReferenceBackgroundColor transparent
+	ReferenceBorderColor #868E96
+	ReferenceFontColor #343A40
+	ReferenceHeaderFontColor #033C73
+}
+
+
+skinparam partition {
+	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam collections {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam control {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam entity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam boundary {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam agent {
+	BackgroundColor transparent
+	BorderColor #999999
+	FontColor #333333
+}
+
+
+skinparam note {
+	BorderThickness 1
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam artifact {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam component {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam interface {
+	BackgroundColor  transparent
+	BorderColor  #C71C22
+	FontColor #343A40
+}
+
+
+skinparam storage {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+}
+
+
+skinparam node {
+	BackgroundColor transparent
+	BorderColor #343A40
+	FontColor #343A40
+}
+
+
+skinparam cloud {
+	BackgroundColor #F2FCFE-#eeeeee
+	BorderColor #F2FCFE
+	FontColor #343A40
+}
+
+
+skinparam database {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam class {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	FontColor #F8F9FA
+	HeaderBackgroundColor #2FA4E7-#2683B9
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #343A40
+	AttributeFontSize 11
+}
+
+
+skinparam object {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam usecase {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam rectangle {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam package {
+	BackgroundColor transparent
+  	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BorderThickness 2
+}
+
+
+skinparam folder {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+	BorderThickness 2
+}
+
+
+skinparam frame {
+	BackgroundColor transparent
+  	BorderColor #033C73
+	FontColor #033C73
+	BorderThickness 2
+}
+
+
+skinparam state {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #033C73
+	EndColor #033C73
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam queue {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam card {
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam file {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam stack {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+
+
+boundary "HTTP Port"
+
+box Application
+participant SignUpController
+end box
+
+box Domain
+entity user
+entity spec
+entity repo
+end box
+
+boundary "SQL Port"
+
+[-> "HTTP Port": POST /signup
+"HTTP Port" -> SignUpController : {email, token} 
+
+activate SignUpController
+
+SignUpController -> user : new User(email, token)
+activate user
+SignUpController <- user
+
+SignUpController -> repo : new UserRepository()
+activate repo
+SignUpController <- repo
+
+SignUpController -> spec : new UserCreationSpecification(repo)
+activate spec
+SignUpController <- spec
+
+SignUpController -> spec : isSatisfiedBy(user)
+activate spec #LightGray
+spec -> repo : findByEmail(user.email)
+activate repo #LightGray
+repo -> "SQL Port" : SELECT...
+activate "SQL Port" #LightGray
+
+alt user does not yet exist
+    repo <- "SQL Port" : 0 Rows
+    spec <- repo : null
+    SignUpController <- spec : true
+    SignUpController -> repo : add(user)
+    activate repo #Gray
+    repo -> "SQL Port" : INSERT...
+    activate "SQL Port" #Gray
+    repo <- "SQL Port"
+    deactivate "SQL Port"
+    SignUpController <- repo : id
+    deactivate repo
+    "HTTP Port" <- SignUpController: {id}
+    [<- "HTTP Port": 201 CREATED
+else user exists
+    repo <- "SQL Port" : 1 Row
+    deactivate "SQL Port"
+    spec <- repo : id
+    deactivate repo
+    SignUpController <- spec : false
+    deactivate spec
+    "HTTP Port" <- SignUpController: {email}
+    destroy repo
+    destroy spec
+    destroy user
+    destroy SignUpController
+    [<- "HTTP Port": 409 CONFLICT
+end
+
+deactivate SignUpController
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

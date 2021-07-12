@@ -1,0 +1,28 @@
+
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+frame "Identity & Access Management (IAM) Context" {
+
+    class User <<entity>> {
+        #string id
+        #string email
+        #string firebaseToken
+    }
+
+    class UserRepository {
+        +findByEmail(String email):string? 
+        +add(User user): string 
+    }
+
+    class UserCreactionSpecification {
+        #UserRepository repo
+
+        +isSatisfiedBy(User user): boolean 
+    }
+}
+
+UserCreactionSpecification o-> UserRepository : uses
+
+@enduml

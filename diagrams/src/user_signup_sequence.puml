@@ -1,0 +1,74 @@
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+boundary "HTTP Port"
+
+box Application
+participant SignUpController
+end box
+
+box Domain
+entity user
+entity spec
+entity repo
+end box
+
+boundary "SQL Port"
+
+[-> "HTTP Port": POST /signup
+"HTTP Port" -> SignUpController : {email, token} 
+
+activate SignUpController
+
+SignUpController -> user : new User(email, token)
+activate user
+SignUpController <- user
+
+SignUpController -> repo : new UserRepository()
+activate repo
+SignUpController <- repo
+
+SignUpController -> spec : new UserCreationSpecification(repo)
+activate spec
+SignUpController <- spec
+
+SignUpController -> spec : isSatisfiedBy(user)
+activate spec #LightGray
+spec -> repo : findByEmail(user.email)
+activate repo #LightGray
+repo -> "SQL Port" : SELECT...
+activate "SQL Port" #LightGray
+
+alt user does not yet exist
+    repo <- "SQL Port" : 0 Rows
+    spec <- repo : null
+    SignUpController <- spec : true
+    SignUpController -> repo : add(user)
+    activate repo #Gray
+    repo -> "SQL Port" : INSERT...
+    activate "SQL Port" #Gray
+    repo <- "SQL Port"
+    deactivate "SQL Port"
+    SignUpController <- repo : id
+    deactivate repo
+    "HTTP Port" <- SignUpController: {id}
+    [<- "HTTP Port": 201 CREATED
+else user exists
+    repo <- "SQL Port" : 1 Row
+    deactivate "SQL Port"
+    spec <- repo : id
+    deactivate repo
+    SignUpController <- spec : false
+    deactivate spec
+    "HTTP Port" <- SignUpController: {email}
+    destroy repo
+    destroy spec
+    destroy user
+    destroy SignUpController
+    [<- "HTTP Port": 409 CONFLICT
+end
+
+deactivate SignUpController
+
+@enduml

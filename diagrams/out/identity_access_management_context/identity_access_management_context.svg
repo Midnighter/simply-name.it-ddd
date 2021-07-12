@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="221.875px" preserveAspectRatio="none" style="width:789px;height:221px;background:#00000000;" version="1.1" viewBox="0 0 789 221" width="789.5833px" zoomAndPan="magnify"><defs><linearGradient id="g1q4hnrm98cnpt0" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#2FA4E7"/><stop offset="100%" stop-color="#2683B9"/></linearGradient></defs><g><!--MD5=[7c7878b53d56c9607716f4cc8c0ade70]
+cluster Identity & Access Management (IAM) Context--><rect height="208.3333" rx="4.1667" ry="4.1667" style="stroke:#033C73;stroke-width:1.5625;fill:none;" width="776.0417" x="7.2917" y="7.2917"/><path d="M357.2917,7.2917 L357.2917,24.9674 L346.875,35.3841 L7.2917,35.3841 " fill="none" style="stroke:#033C73;stroke-width:1.5625;"/><text fill="#033C73" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="329.1667" x="15.625" y="25.1444">Identity &amp; Access Management (IAM) Context</text><!--MD5=[3fd616f346a44cd59a91eb10b19e157c]
+class User--><rect codeLine="6" height="148.2829" id="User" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="159.375" x="24.4792" y="51.0417"/><rect fill="url(#g1q4hnrm98cnpt0)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="159.375" x="24.4792" y="51.0417"/><rect fill="url(#g1q4hnrm98cnpt0)" height="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="159.375" x="24.4792" y="107.2266"/><rect codeLine="6" fill="none" height="148.2829" id="User" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="159.375" x="24.4792" y="51.0417"/><ellipse cx="70.8333" cy="81.2174" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M72.7376,85.6445 Q72.3145,85.8561 71.8424,85.9701 Q71.3704,86.084 70.8659,86.084 Q69.0104,86.084 68.0339,84.8796 Q67.0736,83.6589 67.0736,81.3639 Q67.0736,79.0527 68.0339,77.8483 Q69.0104,76.6276 70.8659,76.6276 Q71.3704,76.6276 71.8424,76.7415 Q72.3307,76.8392 72.7376,77.0671 L72.7376,79.069 Q72.2819,78.6458 71.8424,78.4505 Q71.403,78.2389 70.9473,78.2389 Q69.9544,78.2389 69.4499,79.0365 Q68.9453,79.8177 68.9453,81.3639 Q68.9453,82.8939 69.4499,83.6751 Q69.9544,84.4564 70.9473,84.4564 Q71.403,84.4564 71.8424,84.2611 Q72.2819,84.0658 72.7376,83.6426 L72.7376,85.6445 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="52.0833" x="93.75" y="73.0611">«entity»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="30.2083" x="104.6875" y="98.0286">User</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="25.5208" x2="182.8125" y1="111.3932" y2="111.3932"/><polygon fill="none" points="35.9375,117.6432,40.1042,121.8099,35.9375,125.9766,31.7708,121.8099" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="48.9583" x="49.4792" y="131.4041">string id</text><polygon fill="none" points="35.9375,141.3981,40.1042,145.5648,35.9375,149.7314,31.7708,145.5648" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="70.8333" x="49.4792" y="155.159">string email</text><polygon fill="none" points="35.9375,165.153,40.1042,169.3197,35.9375,173.4863,31.7708,169.3197" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="122.9167" x="49.4792" y="178.9139">string firebaseToken</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="25.5208" x2="182.8125" y1="190.9912" y2="190.9912"/><!--MD5=[093c210125347143eef5bb9199eae634]
+class UserRepository--><rect codeLine="12" height="99.5605" id="UserRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="230.2083" x="536.9792" y="75"/><rect fill="url(#g1q4hnrm98cnpt0)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="230.2083" x="536.9792" y="75"/><rect fill="url(#g1q4hnrm98cnpt0)" height="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="230.2083" x="536.9792" y="106.2174"/><rect codeLine="12" fill="none" height="99.5605" id="UserRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="230.2083" x="536.9792" y="75"/><ellipse cx="593.2292" cy="92.6921" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M595.1335,97.1191 Q594.7103,97.3307 594.2383,97.4447 Q593.7663,97.5586 593.2617,97.5586 Q591.4063,97.5586 590.4297,96.3542 Q589.4694,95.1335 589.4694,92.8385 Q589.4694,90.5273 590.4297,89.3229 Q591.4063,88.1022 593.2617,88.1022 Q593.7663,88.1022 594.2383,88.2161 Q594.7266,88.3138 595.1335,88.5417 L595.1335,90.5436 Q594.6777,90.1204 594.2383,89.9251 Q593.7988,89.7135 593.3431,89.7135 Q592.3503,89.7135 591.8457,90.5111 Q591.3411,91.2923 591.3411,92.8385 Q591.3411,94.3685 591.8457,95.1497 Q592.3503,95.931 593.3431,95.931 Q593.7988,95.931 594.2383,95.7357 Q594.6777,95.5404 595.1335,95.1172 L595.1335,97.1191 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="98.9583" x="618.2292" y="97.0194">UserRepository</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="538.0208" x2="766.1458" y1="110.3841" y2="110.3841"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="538.0208" x2="766.1458" y1="118.7174" y2="118.7174"/><ellipse cx="548.4375" cy="130.1758" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="193.75" x="561.9792" y="138.7283">findByEmail(String email):string?</text><ellipse cx="548.4375" cy="153.9307" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="132.2917" x="561.9792" y="162.4832">add(User user): string</text><!--MD5=[24aeec85d1fb1d9a7c8c804147bdce35]
+class UserCreactionSpecification--><rect codeLine="17" height="99.5605" id="UserCreactionSpecification" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="236.4583" x="220.3125" y="75"/><rect fill="url(#g1q4hnrm98cnpt0)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="236.4583" x="220.3125" y="75"/><rect fill="url(#g1q4hnrm98cnpt0)" height="4.1667" style="stroke:url(#g1q4hnrm98cnpt0);stroke-width:1.0416666666666667;" width="236.4583" x="220.3125" y="106.2174"/><rect codeLine="17" fill="none" height="99.5605" id="UserCreactionSpecification" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="236.4583" x="220.3125" y="75"/><ellipse cx="243.3333" cy="92.6921" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M245.2376,97.1191 Q244.8145,97.3307 244.3424,97.4447 Q243.8704,97.5586 243.3659,97.5586 Q241.5104,97.5586 240.5339,96.3542 Q239.5736,95.1335 239.5736,92.8385 Q239.5736,90.5273 240.5339,89.3229 Q241.5104,88.1022 243.3659,88.1022 Q243.8704,88.1022 244.3424,88.2161 Q244.8307,88.3138 245.2376,88.5417 L245.2376,90.5436 Q244.7819,90.1204 244.3424,89.9251 Q243.903,89.7135 243.4473,89.7135 Q242.4544,89.7135 241.9499,90.5111 Q241.4453,91.2923 241.4453,92.8385 Q241.4453,94.3685 241.9499,95.1497 Q242.4544,95.931 243.4473,95.931 Q243.903,95.931 244.3424,95.7357 Q244.7819,95.5404 245.2376,95.1172 L245.2376,97.1191 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="176.0417" x="263.9583" y="97.0194">UserCreactionSpecification</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="221.3542" x2="455.7292" y1="110.3841" y2="110.3841"/><polygon fill="none" points="231.7708,116.6341,235.9375,120.8008,231.7708,124.9674,227.6042,120.8008" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="121.875" x="245.3125" y="130.395">UserRepository repo</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="221.3542" x2="455.7292" y1="142.4723" y2="142.4723"/><ellipse cx="231.7708" cy="153.9307" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="200" x="245.3125" y="162.4832">isSatisfiedBy(User user): boolean</text><!--MD5=[a564867b075ca5c48b4e94eeffd3431f]
+link UserCreactionSpecification to UserRepository--><path codeLine="24" d="M469.5833,125 C469.5833,125 505.7083,125 522.8542,125 " fill="none" id="UserCreactionSpecification-UserRepository" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="536.4896,125,527.1146,120.8333,531.2813,125,527.1146,129.1667,536.4896,125" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="531.2813" x2="522.9479" y1="125" y2="125"/><polygon points="457.0833,125,463.3333,129.1667,469.5833,125,463.3333,120.8333,457.0833,125" style="stroke:#2FA4E7;stroke-width:3.125;fill:none;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="31.25" x="481.25" y="113.6861">uses</text><!--MD5=[2157edee7fe6ed23d91f6d46f305d97d]
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+frame "Identity & Access Management (IAM) Context" {
+
+    class User <<entity>> {
+        #string id
+        #string email
+        #string firebaseToken
+    }
+
+    class UserRepository {
+        +findByEmail(String email):string? 
+        +add(User user): string 
+    }
+
+    class UserCreactionSpecification {
+        #UserRepository repo
+
+        +isSatisfiedBy(User user): boolean 
+    }
+}
+
+UserCreactionSpecification o-> UserRepository : uses
+
+@enduml
+
+@startuml
+
+
+
+skinparam backgroundColor transparent
+skinparam useBetaStyle false
+
+
+
+
+
+
+
+skinparam defaultFontName       "Verdana"
+skinparam defaultFontSize       12
+skinparam dpi                   100
+skinparam shadowing             false
+skinparam roundcorner           8
+skinparam ParticipantPadding    40
+skinparam BoxPadding            40
+skinparam Padding               5
+skinparam ArrowColor            #868E96
+skinparam stereotype {
+    CBackgroundColor #EDF0F2
+    CBorderColor #BABDBF
+    ABackgroundColor #8FB961
+    ABorderColor $SUCCESS_DARK
+    IBackgroundColor #D2494E
+    IBorderColor $DANGER_DARK
+    EBackgroundColor #E47833
+    EBorderColor $WARNING_DARK
+    NBackgroundColor #35638F
+    NBorderColor $INFO_DARK
+}
+skinparam title {
+	FontColor	                 #2FA4E7
+	BorderColor	                 #BABDBF
+	FontSize	    	         20
+	BorderRoundCorner            8
+	BorderThickness 	         1
+	BackgroundColor              transparent
+}
+
+skinparam legend {
+	BackgroundColor transparent
+	BorderColor #BABDBF
+	FontColor #343A40
+}
+
+skinparam swimlane {
+	BorderColor #033C73
+	BorderThickness 2
+	TitleBackgroundColor  #EDF0F2-#E9ECEF
+	TitleFontColor #2FA4E7
+}
+
+
+skinparam activity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BarColor #73A839
+	StartColor #033C73
+	EndColor #033C73
+	DiamondBackgroundColor transparent
+  	DiamondBorderColor #BABDBF
+	DiamondFontColor #BABDBF
+}
+
+
+skinparam participant {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	ParticipantBorderThickness 2
+}
+
+
+skinparam actor {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam arrow {
+	Thickness 3
+	Color #2FA4E7
+	FontColor #343A40
+}
+
+
+skinparam sequence {
+	BorderColor #2FA4E7
+	TitleFontColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #2FA4E7
+	EndColor #2FA4E7
+	BoxBackgroundColor transparent
+	BoxBorderColor #868E96
+	BoxFontColor #343A40
+	LifeLineBorderColor #BABDBF
+	LifeLineBorderThickness 2
+	LifeLineBackgroundColor transparent
+	GroupBorderColor #868E96
+	GroupFontColor #343A40
+	GroupHeaderFontColor #033C73
+	DividerBackgroundColor transparent
+    DividerBorderColor #868E96
+    DividerBorderThickness 2
+    DividerFontColor #343A40
+	ReferenceBackgroundColor transparent
+	ReferenceBorderColor #868E96
+	ReferenceFontColor #343A40
+	ReferenceHeaderFontColor #033C73
+}
+
+
+skinparam partition {
+	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam collections {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam control {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam entity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam boundary {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam agent {
+	BackgroundColor transparent
+	BorderColor #999999
+	FontColor #333333
+}
+
+
+skinparam note {
+	BorderThickness 1
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam artifact {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam component {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam interface {
+	BackgroundColor  transparent
+	BorderColor  #C71C22
+	FontColor #343A40
+}
+
+
+skinparam storage {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+}
+
+
+skinparam node {
+	BackgroundColor transparent
+	BorderColor #343A40
+	FontColor #343A40
+}
+
+
+skinparam cloud {
+	BackgroundColor #F2FCFE-#eeeeee
+	BorderColor #F2FCFE
+	FontColor #343A40
+}
+
+
+skinparam database {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam class {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	FontColor #F8F9FA
+	HeaderBackgroundColor #2FA4E7-#2683B9
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #343A40
+	AttributeFontSize 11
+}
+
+
+skinparam object {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam usecase {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam rectangle {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam package {
+	BackgroundColor transparent
+  	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BorderThickness 2
+}
+
+
+skinparam folder {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+	BorderThickness 2
+}
+
+
+skinparam frame {
+	BackgroundColor transparent
+  	BorderColor #033C73
+	FontColor #033C73
+	BorderThickness 2
+}
+
+
+skinparam state {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #033C73
+	EndColor #033C73
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam queue {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam card {
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam file {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam stack {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+
+
+frame "Identity & Access Management (IAM) Context" {
+
+    class User <<entity>> {
+        #string id
+        #string email
+        #string firebaseToken
+    }
+
+    class UserRepository {
+        +findByEmail(String email):string? 
+        +add(User user): string 
+    }
+
+    class UserCreactionSpecification {
+        #UserRepository repo
+
+        +isSatisfiedBy(User user): boolean 
+    }
+}
+
+UserCreactionSpecification o-> UserRepository : uses
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>
