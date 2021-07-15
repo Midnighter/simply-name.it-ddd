@@ -1,23 +1,24 @@
 @startuml
 'https://plantuml.com/class-diagram
-!theme cerulean-outline
+' !theme cerulean-outline
+!theme sketchy-outline
 
-boundary "HTTP Port"
+boundary "HTTP Port\nExpress Adapter" as HTTP
 
-box Application
+box Application #8da0cb
 participant SignUpController
 end box
 
-box Domain
+box Domain #fc8d62
 entity user
 entity spec
 entity repo
 end box
 
-boundary "SQL Port"
+boundary "SQL Port\nKnex.js Adapter" as SQL
 
-[-> "HTTP Port": POST /signup
-"HTTP Port" -> SignUpController : {email, token} 
+[-> HTTP: POST /signup
+HTTP -> SignUpController : {email, token} 
 
 activate SignUpController
 
@@ -37,36 +38,36 @@ SignUpController -> spec : isSatisfiedBy(user)
 activate spec #LightGray
 spec -> repo : findByEmail(user.email)
 activate repo #LightGray
-repo -> "SQL Port" : SELECT...
-activate "SQL Port" #LightGray
+repo -> SQL : SELECT...
+activate SQL #LightGray
 
 alt user does not yet exist
-    repo <- "SQL Port" : 0 Rows
+    repo <- SQL : 0 Rows
     spec <- repo : null
     SignUpController <- spec : true
     SignUpController -> repo : add(user)
     activate repo #Gray
-    repo -> "SQL Port" : INSERT...
-    activate "SQL Port" #Gray
-    repo <- "SQL Port"
-    deactivate "SQL Port"
+    repo -> SQL : INSERT...
+    activate SQL #Gray
+    repo <- SQL
+    deactivate SQL
     SignUpController <- repo : id
     deactivate repo
-    "HTTP Port" <- SignUpController: {id}
-    [<- "HTTP Port": 201 CREATED
+    HTTP <- SignUpController: {id}
+    [<- HTTP: 201 CREATED
 else user exists
-    repo <- "SQL Port" : 1 Row
-    deactivate "SQL Port"
+    repo <- SQL : 1 Row
+    deactivate SQL
     spec <- repo : id
     deactivate repo
     SignUpController <- spec : false
     deactivate spec
-    "HTTP Port" <- SignUpController: {email}
+    HTTP <- SignUpController: {email}
     destroy repo
     destroy spec
     destroy user
     destroy SignUpController
-    [<- "HTTP Port": 409 CONFLICT
+    [<- HTTP: 409 CONFLICT
 end
 
 deactivate SignUpController

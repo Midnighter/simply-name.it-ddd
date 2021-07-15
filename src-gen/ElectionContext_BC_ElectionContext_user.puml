@@ -1,0 +1,23 @@
+@startuml
+
+skinparam componentStyle uml2
+
+package user {
+	package "'User' Aggregate" <<Rectangle>> {
+		class User <<(A,#fffab8) Aggregate Root>> {
+			UserId id
+			Profile profile
+		}
+		class UserId <<(V,DarkSeaGreen) Value Object>> {
+		}
+		class Profile <<(V,DarkSeaGreen) Value Object>> {
+			string name
+			string picture
+		}
+	}
+}
+User --> UserId : id
+User --> Profile : profile
+
+
+@enduml

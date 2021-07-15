@@ -1,0 +1,104 @@
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+package Aggregate <<Frame>> {
+
+    abstract class Ranking {
+        <Candidate, number>[] ordering
+    }
+    class Ballot <<value object>>
+    class Outcome <<value object>>
+
+    class Candidate <<value object>> {
+        string name
+        boolean is_blocked
+    }
+
+    enum Permission <<value object>> {
+        VOTE
+        ADD_CANDIDATE
+        BLOCK_CANDIDATE
+        ADD_MEMBER
+    }
+
+    class ElectionBoard <<entity>> <<aggregate root>> {
+        #string title
+        #Member creator
+        #Member[] members
+        #Candidate[] candidates
+        #Outcome outcome
+        #Date deadline
+        #Date createdOn
+
+        +addMember(User user, Permission[] permissions)
+        +removeMember(User user)
+        +boolean isClosed(Date.now())
+        +addCandidate(Candidate newCandidate)
+        +blockCandidate(Candidate candidate)
+        +Candidate[] getPossibleCandidates()
+        +Candidate[] getBlockedCandidates()
+        +Ballot[] getBallots()
+    }
+
+    class Member <<value object>> {
+        #User user
+        Permission[] permissions
+        Ballot ballot
+
+        +changePermissions(Permission[] newPermissions)
+        +changeBallot(Ballot[] newBallot)
+    }
+}
+
+class User <<entity>> {
+    #string email
+    #string fullName
+    #Date createdOn
+    #string token
+    #bytes[] profilePicture
+}
+
+class UserRepository {
+    +User createUser(string name, string email, string token)
+    +inviteUser(string emailAdress)
+    +User getUser(string emailAdress)
+    +User[] findUser(string query)
+}
+
+UserRepository ..> User
+
+class ElectionBoardRepository {
+    +ElectionBoard createElectionBoard(User creator, Date deadline)
+    +ElectionBoard[] findCreatedElectionBoards(User creator)
+    +ElectionBoard[] findMemberElectionBoards(User creator)
+    +ElectionBoard[] findActiveElectionBoards(User creator)
+}
+
+ElectionBoardRepository ..> ElectionBoard
+
+Ballot <|-- Ranking
+Outcome <|-- Ranking
+
+Member *--> "1" Permission
+Member *--> "1" Ballot
+Member o--> "1" User
+
+Ranking o--> "*" Candidate
+
+ElectionBoard o--> "*" Member : members
+ElectionBoard o--> "1" Member : creator
+ElectionBoard *--> "*" Candidate
+ElectionBoard *--> "1" Outcome
+
+abstract class CountingStrategy {
+    +Outcome generateOutcome(Ballot[] election)
+}
+
+class SchulzeService
+
+SchulzeService <|-- CountingStrategy
+
+CountingStrategy ..> Outcome
+
+@enduml

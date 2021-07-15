@@ -1,4 +1,3 @@
-
 @startuml
 'https://plantuml.com/class-diagram
 !theme cerulean-outline
@@ -23,6 +22,6 @@ frame "Identity & Access Management (IAM) Context" {
     }
 }
 
-UserCreactionSpecification o-> UserRepository : uses
+UserCreactionSpecification --> UserRepository : uses
 
 @enduml

@@ -1,0 +1,27 @@
+Domain SimplyNameIt {
+    Subdomain IdentityAccessManagement supports SignUp {
+        type GENERIC_SUBDOMAIN
+        Entity User{
+        }
+    }
+
+    Subdomain Elections supports ChangeRanking {
+        type CORE_DOMAIN
+        Entity Board{
+        }
+    }
+
+}
+
+UserStory SignUp {
+    As a "new user"
+        I want to "create" an "Account" with its "email"
+    so that "I can make use of the full functionality of the app."
+}
+
+UserStory ChangeRanking {
+    As a "Member"
+        I want to "update" a "Ballot"
+    so that "my final ranking reflects my preferences."
+}
+

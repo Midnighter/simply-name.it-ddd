@@ -1,0 +1,38 @@
+@startuml
+
+skinparam componentStyle uml2
+
+package user {
+	package "'User' Aggregate" <<Rectangle>> {
+		class User <<(A,#fffab8) Aggregate Root>> {
+			UserId id
+			Account account
+			Profile profile
+		}
+		class UserId <<(V,DarkSeaGreen) Value Object>> {
+		}
+		class Account <<(V,DarkSeaGreen) Value Object>> {
+			string token
+			string mail
+			Account changeMail(string newMail)
+		}
+		class Profile <<(V,DarkSeaGreen) Value Object>> {
+			string name
+			string picture
+			Profile changeName(string newName)
+			Profile changePicture(string newPicture)
+		}
+	}
+}
+User --> UserId : id
+User --> Account : account
+User --> Profile : profile
+Account --> Account : changeMail
+Profile --> Profile : changeName
+legend left
+  This bounded context implements the subdomain 'IdentityAccessManagement', which contains the following entities:
+   - User
+end legend
+
+
+@enduml

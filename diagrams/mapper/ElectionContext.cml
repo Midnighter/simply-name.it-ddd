@@ -1,0 +1,94 @@
+import "./SimplyNameItDomain.cml"
+import "./IdentityAccessContext.cml"
+
+ContextMap SimplyNameItMap {
+    type SYSTEM_LANDSCAPE
+    state TO_BE
+    contains IdentityAccessContext
+    contains ElectionContext
+
+    IdentityAccessContext [U, S]->[D, C] ElectionContext
+}
+
+BoundedContext ElectionContext implements Elections {
+    type FEATURE
+    domainVisionStatement ""
+    implementationTechnology "JavaScript"
+    Module election {
+        Aggregate Board {
+            Entity Board {
+                aggregateRoot
+                - @BoardId id;
+                - @Layout layout;
+                - @Owner creator;
+                - List<@Member> members;
+                datetime deadline;
+                - List<@Candidate> candidates;
+                - @Result result;
+                def boolean isLocked();
+                def void addMember(@Member member);
+                def void removeMember(@Member member);
+                def void addCandidate(@Candidate candidate);
+                def void blockCandidate(@Candidate candidate);
+                def List<@Candidate> getAvailableCandidates();
+                def List<@Candidate> getBlockedCandidates();
+                Repository BoardRepository {
+                    @Board find(@BoardId id);
+                    List<@Board> findOwned(@UserId id);
+                    List<@Board> findJoined(@UserId id);
+                }
+            }
+            ValueObject BoardId {
+            }
+            ValueObject Layout {
+                string title;
+                string banner;
+                def @Layout changeTitle(string newTitle);
+                def @Layout changeBanner(string newBanner);
+            }
+            ValueObject Owner extends User {
+                - @UserId id;
+                - @Profile profile;
+                - @Role role
+                - @Ballot ballot
+                def void changeBallot(@Ballot newBallot);
+            }
+            ValueObject Member extends User {
+                - @UserId id;
+                - @Profile profile;
+                - @Role role
+                - @Ballot ballot
+                def void changeRole(@Role newRole);
+                def void changeBallot(@Ballot newBallot);
+            }
+            enum Role {
+                BASIC_MEMBER,
+                ADD_CANDIDATES,
+                ADD_MEMBERS,
+                OWNER
+            }
+            ValueObject Ranking {
+                - @Candidate candidate;
+                number rank;
+            }
+            ValueObject Ballot {
+                - List<@Ranking> ranking;
+            }
+            ValueObject Result {
+                - List<@Ranking> ranking;
+            }
+            ValueObject Candidate {
+                string name;
+                boolean isBlocked;
+            }
+            Service ResultService {
+                @Result generate(List<@Ballot> election);
+            }
+            DomainEvent BallotChanged {
+                - @Ballot ballot
+                datetime completedOn
+            }
+        }
+    }
+}
+

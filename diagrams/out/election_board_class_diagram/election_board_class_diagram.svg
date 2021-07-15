@@ -1,0 +1,566 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1766.6667px" preserveAspectRatio="none" style="width:1171px;height:1766px;background:#00000000;" version="1.1" viewBox="0 0 1171 1766" width="1171.875px" zoomAndPan="magnify"><defs><linearGradient id="gedpw8us2bi330" x1="50%" x2="50%" y1="0%" y2="100%"><stop offset="0%" stop-color="#2FA4E7"/><stop offset="100%" stop-color="#2683B9"/></linearGradient></defs><g><!--MD5=[9d1b795d975ab05f601abc37ebe56014]
+cluster Aggregate--><rect height="1506.25" rx="4.1667" ry="4.1667" style="stroke:#033C73;stroke-width:1.5625;fill:none;" width="447.9167" x="400" y="254.1667"/><path d="M498.9583,254.1667 L498.9583,271.8424 L488.5417,282.2591 L400,282.2591 " fill="none" style="stroke:#033C73;stroke-width:1.5625;"/><text fill="#033C73" font-family="Verdana" font-size="12.5" font-weight="bold" lengthAdjust="spacing" textLength="78.125" x="408.3333" y="272.0194">Aggregate</text><!--MD5=[8dce5be27b88f5328a055380ca382252]
+class Ranking--><rect codeLine="6" height="75.8057" id="Ranking" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="217.7083" x="455.7292" y="1479.1667"/><rect fill="url(#gedpw8us2bi330)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="217.7083" x="455.7292" y="1479.1667"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="217.7083" x="455.7292" y="1510.3841"/><rect codeLine="6" fill="none" height="75.8057" id="Ranking" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="217.7083" x="455.7292" y="1479.1667"/><ellipse cx="529.1667" cy="1496.8587" fill="#8FB961" rx="10.4167" ry="10.4167" style="stroke:#FFFFFF;stroke-width:1.0416666666666667;"/><path d="M528.7598,1493.8151 L527.9134,1497.5423 L529.6224,1497.5423 L528.7598,1493.8151 Z M527.6693,1492.1712 L529.8665,1492.1712 L532.3242,1501.2858 L530.5176,1501.2858 L529.9642,1499.0397 L527.5553,1499.0397 L527.002,1501.2858 L525.1953,1501.2858 L527.6693,1492.1712 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="52.0833" x="554.1667" y="1501.1861">Ranking</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="456.7708" x2="672.3958" y1="1514.5508" y2="1514.5508"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="194.7917" x="467.1875" y="1534.5617">&lt;Candidate, number&gt;[] ordering</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="456.7708" x2="672.3958" y1="1546.639" y2="1546.639"/><!--MD5=[0c8a5ca64e335d28cfe171be9b7a5fa2]
+class Ballot--><rect codeLine="9" height="77.0182" id="Ballot" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="131.25" x="455.2083" y="1279.1667"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="131.25" x="455.2083" y="1279.1667"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="131.25" x="455.2083" y="1335.3516"/><rect codeLine="9" fill="none" height="77.0182" id="Ballot" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="131.25" x="455.2083" y="1279.1667"/><ellipse cx="469.7917" cy="1309.3424" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M471.696,1313.7695 Q471.2728,1313.9811 470.8008,1314.0951 Q470.3288,1314.209 469.8242,1314.209 Q467.9688,1314.209 466.9922,1313.0046 Q466.0319,1311.7839 466.0319,1309.4889 Q466.0319,1307.1777 466.9922,1305.9733 Q467.9688,1304.7526 469.8242,1304.7526 Q470.3288,1304.7526 470.8008,1304.8665 Q471.2891,1304.9642 471.696,1305.1921 L471.696,1307.194 Q471.2402,1306.7708 470.8008,1306.5755 Q470.3613,1306.3639 469.9056,1306.3639 Q468.9128,1306.3639 468.4082,1307.1615 Q467.9036,1307.9427 467.9036,1309.4889 Q467.9036,1311.0189 468.4082,1311.8001 Q468.9128,1312.5814 469.9056,1312.5814 Q470.3613,1312.5814 470.8008,1312.3861 Q471.2402,1312.1908 471.696,1311.7676 L471.696,1313.7695 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="93.75" x="486.4583" y="1301.1861">«value object»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="36.4583" x="515.1042" y="1326.1536">Ballot</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="456.25" x2="585.4167" y1="1339.5182" y2="1339.5182"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="456.25" x2="585.4167" y1="1347.8516" y2="1347.8516"/><!--MD5=[651984b30145f63e53adab6e7e9bc4b7]
+class Outcome--><rect codeLine="10" height="77.0182" id="Outcome" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="131.25" x="700" y="1111.4583"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="131.25" x="700" y="1111.4583"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="131.25" x="700" y="1167.6432"/><rect codeLine="10" fill="none" height="77.0182" id="Outcome" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="131.25" x="700" y="1111.4583"/><ellipse cx="714.5833" cy="1141.6341" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M716.4876,1146.0612 Q716.0645,1146.2728 715.5924,1146.3867 Q715.1204,1146.5007 714.6159,1146.5007 Q712.7604,1146.5007 711.7839,1145.2962 Q710.8236,1144.0755 710.8236,1141.7806 Q710.8236,1139.4694 711.7839,1138.265 Q712.7604,1137.0443 714.6159,1137.0443 Q715.1204,1137.0443 715.5924,1137.1582 Q716.0807,1137.2559 716.4876,1137.4837 L716.4876,1139.4857 Q716.0319,1139.0625 715.5924,1138.8672 Q715.153,1138.6556 714.6973,1138.6556 Q713.7044,1138.6556 713.1999,1139.4531 Q712.6953,1140.2344 712.6953,1141.7806 Q712.6953,1143.3105 713.1999,1144.0918 Q713.7044,1144.873 714.6973,1144.873 Q715.153,1144.873 715.5924,1144.6777 Q716.0319,1144.4824 716.4876,1144.0592 L716.4876,1146.0612 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="93.75" x="731.25" y="1133.4778">«value object»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="58.3333" x="748.9583" y="1158.4452">Outcome</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="701.0417" x2="830.2083" y1="1171.8099" y2="1171.8099"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="701.0417" x2="830.2083" y1="1180.1432" y2="1180.1432"/><!--MD5=[d1f051c962f93ac764d41377d96968df]
+class Candidate--><rect codeLine="12" height="124.528" id="Candidate" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="135.4167" x="456.25" y="1618.75"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="135.4167" x="456.25" y="1618.75"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="135.4167" x="456.25" y="1674.9349"/><rect codeLine="12" fill="none" height="124.528" id="Candidate" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="135.4167" x="456.25" y="1618.75"/><ellipse cx="472.7083" cy="1648.9258" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M474.6126,1653.3529 Q474.1895,1653.5645 473.7174,1653.6784 Q473.2454,1653.7923 472.7409,1653.7923 Q470.8854,1653.7923 469.9089,1652.5879 Q468.9486,1651.3672 468.9486,1649.0723 Q468.9486,1646.7611 469.9089,1645.5566 Q470.8854,1644.3359 472.7409,1644.3359 Q473.2454,1644.3359 473.7174,1644.4499 Q474.2057,1644.5475 474.6126,1644.7754 L474.6126,1646.7773 Q474.1569,1646.3542 473.7174,1646.1589 Q473.278,1645.9473 472.8223,1645.9473 Q471.8294,1645.9473 471.3249,1646.7448 Q470.8203,1647.526 470.8203,1649.0723 Q470.8203,1650.6022 471.3249,1651.3835 Q471.8294,1652.1647 472.8223,1652.1647 Q473.278,1652.1647 473.7174,1651.9694 Q474.1569,1651.7741 474.6126,1651.3509 L474.6126,1653.3529 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="93.75" x="489.7917" y="1640.7694">«value object»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="66.6667" x="503.3333" y="1665.7369">Candidate</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="457.2917" x2="590.625" y1="1679.1016" y2="1679.1016"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="71.875" x="467.7083" y="1699.1124">string name</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="112.5" x="467.7083" y="1722.8673">boolean is_blocked</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="457.2917" x2="590.625" y1="1734.9447" y2="1734.9447"/><!--MD5=[03da7ad6344b0b2c818a169ad3cc63fd]
+class Permission--><rect codeLine="17" height="172.0378" id="Permission" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="134.375" x="623.4375" y="1231.7708"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="134.375" x="623.4375" y="1231.7708"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="134.375" x="623.4375" y="1287.9557"/><rect codeLine="17" fill="none" height="172.0378" id="Permission" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="134.375" x="623.4375" y="1231.7708"/><ellipse cx="639.4271" cy="1261.9466" fill="#E47833" rx="10.4167" ry="10.4167" style="stroke:#FFFFFF;stroke-width:1.0416666666666667;"/><path d="M641.9661,1266.6341 L636.2858,1266.6341 L636.2858,1257.5195 L641.9661,1257.5195 L641.9661,1259.1146 L638.0924,1259.1146 L638.0924,1261.0677 L641.5918,1261.0677 L641.5918,1262.6628 L638.0924,1262.6628 L638.0924,1265.0391 L641.9661,1265.0391 L641.9661,1266.6341 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="93.75" x="656.4063" y="1253.7903">«value object»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="70.8333" x="667.8646" y="1278.7577">Permission</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="624.4792" x2="756.7708" y1="1292.1224" y2="1292.1224"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="31.25" x="634.8958" y="1312.1333">VOTE</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="95.8333" x="634.8958" y="1335.8882">ADD_CANDIDATE</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="111.4583" x="634.8958" y="1359.643">BLOCK_CANDIDATE</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="79.1667" x="634.8958" y="1383.3979">ADD_MEMBER</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="624.4792" x2="756.7708" y1="1395.4753" y2="1395.4753"/><!--MD5=[8c78fc17f783daf587fb1ec6e412568e]
+class ElectionBoard--><rect codeLine="24" height="447.8923" id="ElectionBoard" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="335.4167" x="476.0417" y="297.9167"/><rect fill="url(#gedpw8us2bi330)" height="74.9023" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="335.4167" x="476.0417" y="297.9167"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="335.4167" x="476.0417" y="368.6523"/><rect codeLine="24" fill="none" height="447.8923" id="ElectionBoard" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="335.4167" x="476.0417" y="297.9167"/><ellipse cx="579.1667" cy="335.3678" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M581.071,339.7949 Q580.6478,340.0065 580.1758,340.1204 Q579.7038,340.2344 579.1992,340.2344 Q577.3438,340.2344 576.3672,339.0299 Q575.4069,337.8092 575.4069,335.5143 Q575.4069,333.2031 576.3672,331.9987 Q577.3438,330.778 579.1992,330.778 Q579.7038,330.778 580.1758,330.8919 Q580.6641,330.9896 581.071,331.2174 L581.071,333.2194 Q580.6152,332.7962 580.1758,332.6009 Q579.7363,332.3893 579.2806,332.3893 Q578.2878,332.3893 577.7832,333.1868 Q577.2786,333.9681 577.2786,335.5143 Q577.2786,337.0443 577.7832,337.8255 Q578.2878,338.6068 579.2806,338.6068 Q579.7363,338.6068 580.1758,338.4115 Q580.6152,338.2161 581.071,337.793 L581.071,339.7949 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="52.0833" x="633.3333" y="319.9361">«entity»</text><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="114.5833" x="602.0833" y="334.4869">«aggregate root»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="90.625" x="614.0625" y="359.4543">ElectionBoard</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="477.0833" x2="810.4167" y1="372.819" y2="372.819"/><polygon fill="none" points="487.5,379.069,491.6667,383.2357,487.5,387.4023,483.3333,383.2357" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="60.4167" x="501.0417" y="392.8299">string title</text><polygon fill="none" points="487.5,402.8239,491.6667,406.9906,487.5,411.1572,483.3333,406.9906" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="94.7917" x="501.0417" y="416.5848">Member creator</text><polygon fill="none" points="487.5,426.5788,491.6667,430.7454,487.5,434.9121,483.3333,430.7454" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="117.7083" x="501.0417" y="440.3397">Member[] members</text><polygon fill="none" points="487.5,450.3337,491.6667,454.5003,487.5,458.667,483.3333,454.5003" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="136.4583" x="501.0417" y="464.0945">Candidate[] candidates</text><polygon fill="none" points="487.5,474.0885,491.6667,478.2552,487.5,482.4219,483.3333,478.2552" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="108.3333" x="501.0417" y="487.8494">Outcome outcome</text><polygon fill="none" points="487.5,497.8434,491.6667,502.0101,487.5,506.1768,483.3333,502.0101" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="81.25" x="501.0417" y="511.6043">Date deadline</text><polygon fill="none" points="487.5,521.5983,491.6667,525.765,487.5,529.9316,483.3333,525.765" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="92.7083" x="501.0417" y="535.3592">Date createdOn</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="477.0833" x2="810.4167" y1="547.4365" y2="547.4365"/><ellipse cx="487.5" cy="558.8949" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="298.9583" x="501.0417" y="567.4474">addMember(User user, Permission[] permissions)</text><ellipse cx="487.5" cy="582.6497" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="160.4167" x="501.0417" y="591.2023">removeMember(User user)</text><ellipse cx="487.5" cy="606.4046" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="173.9583" x="501.0417" y="614.9572">boolean isClosed(Date.now())</text><ellipse cx="487.5" cy="630.1595" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="236.4583" x="501.0417" y="638.7121">addCandidate(Candidate newCandidate)</text><ellipse cx="487.5" cy="653.9144" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="218.75" x="501.0417" y="662.4669">blockCandidate(Candidate candidate)</text><ellipse cx="487.5" cy="677.6693" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="215.625" x="501.0417" y="686.2218">Candidate[] getPossibleCandidates()</text><ellipse cx="487.5" cy="701.4242" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="211.4583" x="501.0417" y="709.9767">Candidate[] getBlockedCandidates()</text><ellipse cx="487.5" cy="725.179" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="113.5417" x="501.0417" y="733.7316">Ballot[] getBallots()</text><!--MD5=[f58fd777f29c17413488bea9e7cfcca3]
+class Member--><rect codeLine="43" height="195.7926" id="Member" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="338.5417" x="454.6875" y="884.375"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="338.5417" x="454.6875" y="884.375"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="338.5417" x="454.6875" y="940.5599"/><rect codeLine="43" fill="none" height="195.7926" id="Member" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="338.5417" x="454.6875" y="884.375"/><ellipse cx="569.7917" cy="914.5508" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M571.696,918.9779 Q571.2728,919.1895 570.8008,919.3034 Q570.3288,919.4173 569.8242,919.4173 Q567.9688,919.4173 566.9922,918.2129 Q566.0319,916.9922 566.0319,914.6973 Q566.0319,912.3861 566.9922,911.1816 Q567.9688,909.9609 569.8242,909.9609 Q570.3288,909.9609 570.8008,910.0749 Q571.2891,910.1725 571.696,910.4004 L571.696,912.4023 Q571.2402,911.9792 570.8008,911.7839 Q570.3613,911.5723 569.9056,911.5723 Q568.9128,911.5723 568.4082,912.3698 Q567.9036,913.151 567.9036,914.6973 Q567.9036,916.2272 568.4082,917.0085 Q568.9128,917.7897 569.9056,917.7897 Q570.3613,917.7897 570.8008,917.5944 Q571.2402,917.3991 571.696,916.9759 L571.696,918.9779 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="93.75" x="592.7083" y="906.3944">«value object»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="52.0833" x="613.5417" y="931.3619">Member</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="455.7292" x2="792.1875" y1="944.7266" y2="944.7266"/><polygon fill="none" points="466.1458,950.9766,470.3125,955.1432,466.1458,959.3099,461.9792,955.1432" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="59.375" x="479.6875" y="964.7374">User user</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="153.125" x="479.6875" y="988.4923">Permission[] permissions</text><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="69.7917" x="479.6875" y="1012.2472">Ballot ballot</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="455.7292" x2="792.1875" y1="1024.3245" y2="1024.3245"/><ellipse cx="466.1458" cy="1035.7829" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="302.0833" x="479.6875" y="1044.3354">changePermissions(Permission[] newPermissions)</text><ellipse cx="466.1458" cy="1059.5378" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="187.5" x="479.6875" y="1068.0903">changeBallot(Ballot[] newBallot)</text><!--MD5=[3fd616f346a44cd59a91eb10b19e157c]
+class User--><rect codeLine="53" height="195.7926" id="User" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="159.375" x="134.8958" y="1219.7917"/><rect fill="url(#gedpw8us2bi330)" height="60.3516" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="159.375" x="134.8958" y="1219.7917"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="159.375" x="134.8958" y="1275.9766"/><rect codeLine="53" fill="none" height="195.7926" id="User" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="159.375" x="134.8958" y="1219.7917"/><ellipse cx="181.25" cy="1249.9674" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M183.1543,1254.3945 Q182.7311,1254.6061 182.2591,1254.7201 Q181.7871,1254.834 181.2826,1254.834 Q179.4271,1254.834 178.4505,1253.6296 Q177.4902,1252.4089 177.4902,1250.1139 Q177.4902,1247.8027 178.4505,1246.5983 Q179.4271,1245.3776 181.2826,1245.3776 Q181.7871,1245.3776 182.2591,1245.4915 Q182.7474,1245.5892 183.1543,1245.8171 L183.1543,1247.819 Q182.6986,1247.3958 182.2591,1247.2005 Q181.8197,1246.9889 181.3639,1246.9889 Q180.3711,1246.9889 179.8665,1247.7865 Q179.362,1248.5677 179.362,1250.1139 Q179.362,1251.6439 179.8665,1252.4251 Q180.3711,1253.2064 181.3639,1253.2064 Q181.8197,1253.2064 182.2591,1253.0111 Q182.6986,1252.8158 183.1543,1252.3926 L183.1543,1254.3945 Z " fill="#000000"/><text fill="#343A40" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="52.0833" x="204.1667" y="1241.8111">«entity»</text><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="30.2083" x="215.1042" y="1266.7786">User</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="135.9375" x2="293.2292" y1="1280.1432" y2="1280.1432"/><polygon fill="none" points="146.3542,1286.3932,150.5208,1290.5599,146.3542,1294.7266,142.1875,1290.5599" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="70.8333" x="159.8958" y="1300.1541">string email</text><polygon fill="none" points="146.3542,1310.1481,150.5208,1314.3148,146.3542,1318.4814,142.1875,1314.3148" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="90.625" x="159.8958" y="1323.909">string fullName</text><polygon fill="none" points="146.3542,1333.903,150.5208,1338.0697,146.3542,1342.2363,142.1875,1338.0697" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="92.7083" x="159.8958" y="1347.6639">Date createdOn</text><polygon fill="none" points="146.3542,1357.6579,150.5208,1361.8245,146.3542,1365.9912,142.1875,1361.8245" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="70.8333" x="159.8958" y="1371.4188">string token</text><polygon fill="none" points="146.3542,1381.4128,150.5208,1385.5794,146.3542,1389.7461,142.1875,1385.5794" style="stroke:#B38D22;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="122.9167" x="159.8958" y="1395.1736">bytes[] profilePicture</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="135.9375" x2="293.2292" y1="1407.251" y2="1407.251"/><!--MD5=[093c210125347143eef5bb9199eae634]
+class UserRepository--><rect codeLine="61" height="147.0703" id="UserRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="372.9167" x="7.2917" y="908.8542"/><rect fill="url(#gedpw8us2bi330)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="372.9167" x="7.2917" y="908.8542"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="372.9167" x="7.2917" y="940.0716"/><rect codeLine="61" fill="none" height="147.0703" id="UserRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="372.9167" x="7.2917" y="908.8542"/><ellipse cx="134.8958" cy="926.5462" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M136.8001,930.9733 Q136.377,931.1849 135.9049,931.2988 Q135.4329,931.4128 134.9284,931.4128 Q133.0729,931.4128 132.0964,930.2083 Q131.1361,928.9876 131.1361,926.6927 Q131.1361,924.3815 132.0964,923.1771 Q133.0729,921.9564 134.9284,921.9564 Q135.4329,921.9564 135.9049,922.0703 Q136.3932,922.168 136.8001,922.3958 L136.8001,924.3978 Q136.3444,923.9746 135.9049,923.7793 Q135.4655,923.5677 135.0098,923.5677 Q134.0169,923.5677 133.5124,924.3652 Q133.0078,925.1465 133.0078,926.6927 Q133.0078,928.2227 133.5124,929.0039 Q134.0169,929.7852 135.0098,929.7852 Q135.4655,929.7852 135.9049,929.5898 Q136.3444,929.3945 136.8001,928.9714 L136.8001,930.9733 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="98.9583" x="159.8958" y="930.8736">UserRepository</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="8.3333" x2="379.1667" y1="944.2383" y2="944.2383"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="8.3333" x2="379.1667" y1="952.5716" y2="952.5716"/><ellipse cx="18.75" cy="964.0299" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="336.4583" x="32.2917" y="972.5825">User createUser(string name, string email, string token)</text><ellipse cx="18.75" cy="987.7848" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="180.2083" x="32.2917" y="996.3374">inviteUser(string emailAdress)</text><ellipse cx="18.75" cy="1011.5397" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="200" x="32.2917" y="1020.0923">User getUser(string emailAdress)</text><ellipse cx="18.75" cy="1035.2946" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="170.8333" x="32.2917" y="1043.8471">User[] findUser(string query)</text><!--MD5=[26f10598c241beadc9e7abf9126ab0e5]
+class ElectionBoardRepository--><rect codeLine="70" height="147.0703" id="ElectionBoardRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="413.5417" x="436.9792" y="7.2917"/><rect fill="url(#gedpw8us2bi330)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="413.5417" x="436.9792" y="7.2917"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="413.5417" x="436.9792" y="38.5091"/><rect codeLine="70" fill="none" height="147.0703" id="ElectionBoardRepository" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="413.5417" x="436.9792" y="7.2917"/><ellipse cx="554.6875" cy="24.9837" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M556.5918,29.4108 Q556.1686,29.6224 555.6966,29.7363 Q555.2246,29.8503 554.7201,29.8503 Q552.8646,29.8503 551.888,28.6458 Q550.9277,27.4251 550.9277,25.1302 Q550.9277,22.819 551.888,21.6146 Q552.8646,20.3939 554.7201,20.3939 Q555.2246,20.3939 555.6966,20.5078 Q556.1849,20.6055 556.5918,20.8333 L556.5918,22.8353 Q556.1361,22.4121 555.6966,22.2168 Q555.2572,22.0052 554.8014,22.0052 Q553.8086,22.0052 553.304,22.8027 Q552.7995,23.584 552.7995,25.1302 Q552.7995,26.6602 553.304,27.4414 Q553.8086,28.2227 554.8014,28.2227 Q555.2572,28.2227 555.6966,28.0273 Q556.1361,27.832 556.5918,27.4089 L556.5918,29.4108 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="159.375" x="579.6875" y="29.3111">ElectionBoardRepository</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="438.0208" x2="849.4792" y1="42.6758" y2="42.6758"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="438.0208" x2="849.4792" y1="51.0091" y2="51.0091"/><ellipse cx="448.4375" cy="62.4674" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="377.0833" x="461.9792" y="71.02">ElectionBoard createElectionBoard(User creator, Date deadline)</text><ellipse cx="448.4375" cy="86.2223" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="334.375" x="461.9792" y="94.7749">ElectionBoard[] findCreatedElectionBoards(User creator)</text><ellipse cx="448.4375" cy="109.9772" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="335.4167" x="461.9792" y="118.5298">ElectionBoard[] findMemberElectionBoards(User creator)</text><ellipse cx="448.4375" cy="133.7321" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="321.875" x="461.9792" y="142.2846">ElectionBoard[] findActiveElectionBoards(User creator)</text><!--MD5=[e7444c0bffbe8f8c83646919e8b807ee]
+class CountingStrategy--><rect codeLine="93" height="75.8057" id="CountingStrategy" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="300" x="864.5833" y="777.0833"/><rect fill="url(#gedpw8us2bi330)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="300" x="864.5833" y="777.0833"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="300" x="864.5833" y="808.3008"/><rect codeLine="93" fill="none" height="75.8057" id="CountingStrategy" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="300" x="864.5833" y="777.0833"/><ellipse cx="947.9167" cy="794.7754" fill="#8FB961" rx="10.4167" ry="10.4167" style="stroke:#FFFFFF;stroke-width:1.0416666666666667;"/><path d="M947.5098,791.7318 L946.6634,795.459 L948.3724,795.459 L947.5098,791.7318 Z M946.4193,790.0879 L948.6165,790.0879 L951.0742,799.2025 L949.2676,799.2025 L948.7142,796.9564 L946.3053,796.9564 L945.752,799.2025 L943.9453,799.2025 L946.4193,790.0879 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" font-style="italic" lengthAdjust="spacing" textLength="114.5833" x="972.9167" y="799.1028">CountingStrategy</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="865.625" x2="1163.5417" y1="812.4674" y2="812.4674"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="865.625" x2="1163.5417" y1="820.8008" y2="820.8008"/><ellipse cx="876.0417" cy="832.2591" fill="#84BE84" rx="3.125" ry="3.125" style="stroke:#038048;stroke-width:1.0416666666666667;"/><text fill="#343A40" font-family="Verdana" font-size="11.4583" lengthAdjust="spacing" textLength="263.5417" x="889.5833" y="840.8117">Outcome generateOutcome(Ballot[] election)</text><!--MD5=[a23d63df8a61ec1c103a2e63078c6dac]
+class SchulzeService--><rect codeLine="97" height="52.0508" id="SchulzeService" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;fill:none;" width="137.5" x="945.8333" y="185.4167"/><rect fill="url(#gedpw8us2bi330)" height="35.3841" rx="4.1667" ry="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="137.5" x="945.8333" y="185.4167"/><rect fill="url(#gedpw8us2bi330)" height="4.1667" style="stroke:url(#gedpw8us2bi330);stroke-width:1.0416666666666667;" width="137.5" x="945.8333" y="216.6341"/><rect codeLine="97" fill="none" height="52.0508" id="SchulzeService" rx="4.1667" ry="4.1667" style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" width="137.5" x="945.8333" y="185.4167"/><ellipse cx="960.4167" cy="203.1087" fill="#EDF0F2" rx="10.4167" ry="10.4167" style="stroke:#BABDBF;stroke-width:1.0416666666666667;"/><path d="M962.321,207.5358 Q961.8978,207.7474 961.4258,207.8613 Q960.9538,207.9753 960.4492,207.9753 Q958.5938,207.9753 957.6172,206.7708 Q956.6569,205.5501 956.6569,203.2552 Q956.6569,200.944 957.6172,199.7396 Q958.5938,198.5189 960.4492,198.5189 Q960.9538,198.5189 961.4258,198.6328 Q961.9141,198.7305 962.321,198.9583 L962.321,200.9603 Q961.8652,200.5371 961.4258,200.3418 Q960.9863,200.1302 960.5306,200.1302 Q959.5378,200.1302 959.0332,200.9277 Q958.5286,201.709 958.5286,203.2552 Q958.5286,204.7852 959.0332,205.5664 Q959.5378,206.3477 960.5306,206.3477 Q960.9863,206.3477 961.4258,206.1523 Q961.8652,205.957 962.321,205.5339 L962.321,207.5358 Z " fill="#000000"/><text fill="#F8F9FA" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="95.8333" x="979.1667" y="207.4361">SchulzeService</text><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="946.875" x2="1082.2917" y1="220.8008" y2="220.8008"/><line style="stroke:#2FA4E7;stroke-width:1.0416666666666667;" x1="946.875" x2="1082.2917" y1="229.1341" y2="229.1341"/><!--MD5=[6122a42ef3eb625904d9b9b0fc9fafda]
+link UserRepository to User--><path codeLine="68" d="M198.2917,1056.0729 C201.1979,1102.4688 205,1163.2708 208.1979,1214.4792 " fill="none" id="UserRepository-to-User" style="stroke:#2FA4E7;stroke-width:3.125;stroke-dasharray:7.0,7.0;"/><polygon fill="#2FA4E7" points="208.5208,1219.7292,212.1185,1210.1214,208.2089,1214.5302,203.8002,1210.6205,208.5208,1219.7292" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[4e14c563877c455bcfca9b16c8b0f15b]
+link ElectionBoardRepository to ElectionBoard--><path codeLine="77" d="M643.75,154.2708 C643.75,192.6979 643.75,242.2396 643.75,292.4063 " fill="none" id="ElectionBoardRepository-to-ElectionBoard" style="stroke:#2FA4E7;stroke-width:3.125;stroke-dasharray:7.0,7.0;"/><polygon fill="#2FA4E7" points="643.75,297.8854,647.9167,288.5104,643.75,292.6771,639.5833,288.5104,643.75,297.8854" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[10c80f95b36e57f6f7717e0e654d6284]
+reverse link Ballot to Ranking--><path codeLine="79" d="M533.6979,1376.8021 C541.0208,1409.8438 549.9792,1450.25 556.3542,1479.0313 " fill="none" id="Ballot-backto-Ranking" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="none" points="526.5521,1378.2604,529.1667,1356.3438,540.7917,1375.1042,526.5521,1378.2604" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[ddaf968f21d78bb6cfbf0cd3f99682e6]
+reverse link Outcome to Ranking--><path codeLine="80" d="M785.6146,1208.9479 C801.5104,1266.0625 815.2396,1353.5938 776.0417,1415.625 C753.0208,1452.0521 712.8125,1475.5417 673.5938,1490.5729 " fill="none" id="Outcome-backto-Ranking" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="none" points="778.5313,1210.7083,779.5208,1188.6563,792.5,1206.5104,778.5313,1210.7083" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[1fa7e882c33891dc0b5abb1cc9a5feab]
+link Member to Permission--><path codeLine="82" d="M645.876,1092.9015 C645.876,1092.9015 663.125,1179.1667 670.9271,1218.1667 " fill="none" id="Member-Permission" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="673.625,1231.6875,675.8679,1221.6764,672.6014,1226.5807,667.6971,1223.3143,673.625,1231.6875" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="672.6014" x2="670.974" y1="1226.5807" y2="1218.4115"/><polygon fill="#2FA4E7" points="643.4167,1080.6458,640.5611,1087.5935,645.876,1092.9015,648.7316,1085.9539,643.4167,1080.6458" style="stroke:#2FA4E7;stroke-width:3.125;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="8.3333" x="657.5695" y="1215.24">1</text><!--MD5=[254edea85c1225b8b2d351809b4a90e4]
+link Member to Ballot--><path codeLine="83" d="M590.1578,1092.5868 C590.1578,1092.5868 550.6771,1220.1979 536.5729,1265.7917 " fill="none" id="Member-Ballot" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="532.5208,1278.875,539.2734,1271.1514,534.061,1273.8996,531.3128,1268.6871,532.5208,1278.875" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="534.061" x2="536.526" y1="1273.8996" y2="1265.9427"/><polygon fill="#2FA4E7" points="593.8542,1080.6458,588.0257,1085.3842,590.1578,1092.5868,595.9863,1087.8484,593.8542,1080.6458" style="stroke:#2FA4E7;stroke-width:3.125;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="8.3333" x="519.3911" y="1262.7725">1</text><!--MD5=[678b0b523e79cc18d6a39ddec7dade71]
+link Member to User--><path codeLine="84" d="M495.037,1088.3104 C495.037,1088.3104 360.4688,1197.875 305.0104,1243.0417 " fill="none" id="Member-User" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="294.5,1251.5938,304.4008,1248.9057,298.5389,1248.3053,299.1393,1242.4434,294.5,1251.5938" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="298.5389" x2="305" y1="1248.3053" y2="1243.0469"/><polygon points="504.7292,1080.4167,497.2518,1081.1328,495.037,1088.3104,502.5143,1087.5943,504.7292,1080.4167" style="stroke:#2FA4E7;stroke-width:3.125;fill:none;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="8.3333" x="307.9399" y="1237.2957">1</text><!--MD5=[bdb4425ba3590c19902ee7c1077b99de]
+link Ranking to Candidate--><path codeLine="86" d="M552.2223,1567.5106 C552.2223,1567.5106 545.875,1592.8125 542.7813,1605.1771 " fill="none" id="Ranking-Candidate" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="539.4479,1618.4583,545.7769,1610.3839,540.7192,1613.4075,537.6956,1608.3499,539.4479,1618.4583" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="540.7192" x2="542.7396" y1="1613.4075" y2="1605.3229"/><polygon points="555.2604,1555.3854,549.6996,1560.4353,552.2223,1567.5106,557.7831,1562.4607,555.2604,1555.3854" style="stroke:#2FA4E7;stroke-width:3.125;fill:none;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="6.25" x="528.8618" y="1602.2887">*</text><!--MD5=[1a0b6e123ea806414fec580cefe05112]
+link ElectionBoard to Member--><path codeLine="88" d="M569.7923,758.4346 C569.7923,758.4346 567.1146,822.9063 572.9167,853.125 C574.0521,859.0417 575.4583,865.0313 577.0625,871.0208 " fill="none" id="ElectionBoard-Member" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="580.8958,884.1146,582.2592,873.9464,579.4318,879.1163,574.2619,876.2888,580.8958,884.1146" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="579.4318" x2="577.0938" y1="879.1163" y2="871.1146"/><polygon points="571.1667,746.0104,566.3381,751.7644,569.7923,758.4346,574.6209,752.6806,571.1667,746.0104" style="stroke:#2FA4E7;stroke-width:3.125;fill:none;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="60.4167" x="579.1667" y="819.9361">members</text><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="6.25" x="565.1813" y="867.8885">*</text><!--MD5=[1a0b6e123ea806414fec580cefe05112]
+link ElectionBoard to Member--><path codeLine="89" d="M655.0501,758.6242 C655.0501,758.6242 653.0208,823.0625 650,853.125 C649.4271,858.8438 648.7083,864.6771 647.8854,870.5625 " fill="none" id="ElectionBoard-Member-1" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="645.7813,884.3229,651.3221,875.6887,646.5715,879.1749,643.0853,874.4243,645.7813,884.3229" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="646.5715" x2="647.8281" y1="879.1749" y2="870.9375"/><polygon points="655.1875,746.125,650.9524,752.3288,655.0501,758.6242,659.2852,752.4204,655.1875,746.125" style="stroke:#2FA4E7;stroke-width:3.125;fill:none;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="47.9167" x="660.4167" y="819.9361">creator</text><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="8.3333" x="633.3093" y="867.7722">1</text><!--MD5=[ec69e0cd76473f58f296e783453965ef]
+link ElectionBoard to Candidate--><path codeLine="90" d="M478.4729,757.1437 C478.4729,757.1437 417.7083,904.3542 417.7083,981.25 C417.7083,981.25 417.7083,981.25 417.7083,1518.2292 C417.7083,1550.75 432.8646,1581.8021 451.7292,1607.875 " fill="none" id="ElectionBoard-Candidate" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="460.0104,1618.7292,457.6397,1608.7476,456.8526,1614.5873,451.0128,1613.8002,460.0104,1618.7292" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="456.8526" x2="451.7917" y1="1614.5873" y2="1607.9583"/><polygon fill="#2FA4E7" points="484.1563,746.0104,477.6035,749.6826,478.4729,757.1437,485.0257,753.4715,484.1563,746.0104" style="stroke:#2FA4E7;stroke-width:3.125;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="6.25" x="439.291" y="1602.1315">*</text><!--MD5=[e65348866a1115ba4b49c0393e85c80c]
+link ElectionBoard to Outcome--><path codeLine="91" d="M770.2747,757.6363 C770.2747,757.6363 802.2083,842.4375 811.4583,884.375 C830.2188,969.3646 836.6771,996.9063 811.4583,1080.2083 C809.4583,1086.8229 806.5833,1093.375 803.25,1099.6563 " fill="none" id="ElectionBoard-Outcome" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="#2FA4E7" points="796.3438,1111.3646,804.6931,1105.403,798.988,1106.8774,797.5136,1101.1723,796.3438,1111.3646" style="stroke:#2FA4E7;stroke-width:3.125;"/><line style="stroke:#2FA4E7;stroke-width:3.125;" x1="798.988" x2="803.2292" y1="1106.8774" y2="1099.6979"/><polygon fill="#2FA4E7" points="765.4271,746.1146,764.0103,753.4913,770.2747,757.6363,771.6915,750.2596,765.4271,746.1146" style="stroke:#2FA4E7;stroke-width:3.125;"/><text fill="#343A40" font-family="Verdana" font-size="12.5" lengthAdjust="spacing" textLength="8.3333" x="802.6493" y="1105.3148">1</text><!--MD5=[fcbc00a56402174af6b84b62b9c9f7f5]
+reverse link SchulzeService to CountingStrategy--><path codeLine="99" d="M1014.5833,258.6458 C1014.5833,373.7396 1014.5833,671.7813 1014.5833,776.7813 " fill="none" id="SchulzeService-backto-CountingStrategy" style="stroke:#2FA4E7;stroke-width:3.125;"/><polygon fill="none" points="1007.2917,258.4167,1014.5833,237.5833,1021.875,258.4167,1007.2917,258.4167" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[632839ce699c817ef0c183a977466ee7]
+link CountingStrategy to Outcome--><path codeLine="101" d="M993.6458,853.5104 C963.1146,906.5 903.0938,1005.3542 839.5833,1080.2083 C831.6458,1089.5625 822.5208,1098.9479 813.4479,1107.6354 " fill="none" id="CountingStrategy-to-Outcome" style="stroke:#2FA4E7;stroke-width:3.125;stroke-dasharray:7.0,7.0;"/><polygon fill="#2FA4E7" points="809.5625,1111.3229,819.2384,1107.9128,813.3482,1107.7459,813.5151,1101.8557,809.5625,1111.3229" style="stroke:#2FA4E7;stroke-width:3.125;"/><!--MD5=[c5ee82b0a8b2f7611eab324c075c2c6e]
+@startuml
+'https://plantuml.com/class-diagram
+!theme cerulean-outline
+
+package Aggregate <<Frame>> {
+
+    abstract class Ranking {
+        <Candidate, number>[] ordering
+    }
+    class Ballot <<value object>>
+    class Outcome <<value object>>
+
+    class Candidate <<value object>> {
+        string name
+        boolean is_blocked
+    }
+
+    enum Permission <<value object>> {
+        VOTE
+        ADD_CANDIDATE
+        BLOCK_CANDIDATE
+        ADD_MEMBER
+    }
+
+    class ElectionBoard <<entity>> <<aggregate root>> {
+        #string title
+        #Member creator
+        #Member[] members
+        #Candidate[] candidates
+        #Outcome outcome
+        #Date deadline
+        #Date createdOn
+
+        +addMember(User user, Permission[] permissions)
+        +removeMember(User user)
+        +boolean isClosed(Date.now())
+        +addCandidate(Candidate newCandidate)
+        +blockCandidate(Candidate candidate)
+        +Candidate[] getPossibleCandidates()
+        +Candidate[] getBlockedCandidates()
+        +Ballot[] getBallots()
+    }
+
+    class Member <<value object>> {
+        #User user
+        Permission[] permissions
+        Ballot ballot
+
+        +changePermissions(Permission[] newPermissions)
+        +changeBallot(Ballot[] newBallot)
+    }
+}
+
+class User <<entity>> {
+    #string email
+    #string fullName
+    #Date createdOn
+    #string token
+    #bytes[] profilePicture
+}
+
+class UserRepository {
+    +User createUser(string name, string email, string token)
+    +inviteUser(string emailAdress)
+    +User getUser(string emailAdress)
+    +User[] findUser(string query)
+}
+
+UserRepository ..> User
+
+class ElectionBoardRepository {
+    +ElectionBoard createElectionBoard(User creator, Date deadline)
+    +ElectionBoard[] findCreatedElectionBoards(User creator)
+    +ElectionBoard[] findMemberElectionBoards(User creator)
+    +ElectionBoard[] findActiveElectionBoards(User creator)
+}
+
+ElectionBoardRepository ..> ElectionBoard
+
+Ballot <|- - Ranking
+Outcome <|- - Ranking
+
+Member *- -> "1" Permission
+Member *- -> "1" Ballot
+Member o- -> "1" User
+
+Ranking o- -> "*" Candidate
+
+ElectionBoard o- -> "*" Member : members
+ElectionBoard o- -> "1" Member : creator
+ElectionBoard *- -> "*" Candidate
+ElectionBoard *- -> "1" Outcome
+
+abstract class CountingStrategy {
+    +Outcome generateOutcome(Ballot[] election)
+}
+
+class SchulzeService
+
+SchulzeService <|- - CountingStrategy
+
+CountingStrategy ..> Outcome
+
+@enduml
+
+@startuml
+
+
+
+skinparam backgroundColor transparent
+skinparam useBetaStyle false
+
+
+
+
+
+
+
+skinparam defaultFontName       "Verdana"
+skinparam defaultFontSize       12
+skinparam dpi                   100
+skinparam shadowing             false
+skinparam roundcorner           8
+skinparam ParticipantPadding    40
+skinparam BoxPadding            40
+skinparam Padding               5
+skinparam ArrowColor            #868E96
+skinparam stereotype {
+    CBackgroundColor #EDF0F2
+    CBorderColor #BABDBF
+    ABackgroundColor #8FB961
+    ABorderColor $SUCCESS_DARK
+    IBackgroundColor #D2494E
+    IBorderColor $DANGER_DARK
+    EBackgroundColor #E47833
+    EBorderColor $WARNING_DARK
+    NBackgroundColor #35638F
+    NBorderColor $INFO_DARK
+}
+skinparam title {
+	FontColor	                 #2FA4E7
+	BorderColor	                 #BABDBF
+	FontSize	    	         20
+	BorderRoundCorner            8
+	BorderThickness 	         1
+	BackgroundColor              transparent
+}
+
+skinparam legend {
+	BackgroundColor transparent
+	BorderColor #BABDBF
+	FontColor #343A40
+}
+
+skinparam swimlane {
+	BorderColor #033C73
+	BorderThickness 2
+	TitleBackgroundColor  #EDF0F2-#E9ECEF
+	TitleFontColor #2FA4E7
+}
+
+
+skinparam activity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BarColor #73A839
+	StartColor #033C73
+	EndColor #033C73
+	DiamondBackgroundColor transparent
+  	DiamondBorderColor #BABDBF
+	DiamondFontColor #BABDBF
+}
+
+
+skinparam participant {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	ParticipantBorderThickness 2
+}
+
+
+skinparam actor {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam arrow {
+	Thickness 3
+	Color #2FA4E7
+	FontColor #343A40
+}
+
+
+skinparam sequence {
+	BorderColor #2FA4E7
+	TitleFontColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #2FA4E7
+	EndColor #2FA4E7
+	BoxBackgroundColor transparent
+	BoxBorderColor #868E96
+	BoxFontColor #343A40
+	LifeLineBorderColor #BABDBF
+	LifeLineBorderThickness 2
+	LifeLineBackgroundColor transparent
+	GroupBorderColor #868E96
+	GroupFontColor #343A40
+	GroupHeaderFontColor #033C73
+	DividerBackgroundColor transparent
+    DividerBorderColor #868E96
+    DividerBorderThickness 2
+    DividerFontColor #343A40
+	ReferenceBackgroundColor transparent
+	ReferenceBorderColor #868E96
+	ReferenceFontColor #343A40
+	ReferenceHeaderFontColor #033C73
+}
+
+
+skinparam partition {
+	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam collections {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam control {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam entity {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam boundary {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam agent {
+	BackgroundColor transparent
+	BorderColor #999999
+	FontColor #333333
+}
+
+
+skinparam note {
+	BorderThickness 1
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam artifact {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam component {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam interface {
+	BackgroundColor  transparent
+	BorderColor  #C71C22
+	FontColor #343A40
+}
+
+
+skinparam storage {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+}
+
+
+skinparam node {
+	BackgroundColor transparent
+	BorderColor #343A40
+	FontColor #343A40
+}
+
+
+skinparam cloud {
+	BackgroundColor #F2FCFE-#eeeeee
+	BorderColor #F2FCFE
+	FontColor #343A40
+}
+
+
+skinparam database {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam class {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	FontColor #F8F9FA
+	HeaderBackgroundColor #2FA4E7-#2683B9
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #343A40
+	AttributeFontSize 11
+}
+
+
+skinparam object {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StereotypeFontColor #343A40
+	BorderThickness 1
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam usecase {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam rectangle {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	BorderThickness 2
+	StereotypeFontColor #2FA4E7
+}
+
+
+skinparam package {
+	BackgroundColor transparent
+  	BorderColor #2FA4E7
+	FontColor #2FA4E7
+	BorderThickness 2
+}
+
+
+skinparam folder {
+	BackgroundColor transparent
+  	BorderColor #DD5600
+	FontColor #DD5600
+	BorderThickness 2
+}
+
+
+skinparam frame {
+	BackgroundColor transparent
+  	BorderColor #033C73
+	FontColor #033C73
+	BorderThickness 2
+}
+
+
+skinparam state {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+	StartColor #033C73
+	EndColor #033C73
+	AttributeFontColor #BABDBF
+	AttributeFontSize 11
+}
+
+
+skinparam queue {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+skinparam card {
+	BackgroundColor transparent
+	BorderColor #033C73
+	FontColor #033C73
+}
+
+
+skinparam file {
+	BackgroundColor transparent
+	BorderColor #868E96
+	FontColor #868E96
+}
+
+
+skinparam stack {
+		FontColor #2FA4E7
+	BorderColor #2FA4E7
+	BackgroundColor transparent
+}
+
+
+
+
+package Aggregate <<Frame>> {
+
+    abstract class Ranking {
+        <Candidate, number>[] ordering
+    }
+    class Ballot <<value object>>
+    class Outcome <<value object>>
+
+    class Candidate <<value object>> {
+        string name
+        boolean is_blocked
+    }
+
+    enum Permission <<value object>> {
+        VOTE
+        ADD_CANDIDATE
+        BLOCK_CANDIDATE
+        ADD_MEMBER
+    }
+
+    class ElectionBoard <<entity>> <<aggregate root>> {
+        #string title
+        #Member creator
+        #Member[] members
+        #Candidate[] candidates
+        #Outcome outcome
+        #Date deadline
+        #Date createdOn
+
+        +addMember(User user, Permission[] permissions)
+        +removeMember(User user)
+        +boolean isClosed(Date.now())
+        +addCandidate(Candidate newCandidate)
+        +blockCandidate(Candidate candidate)
+        +Candidate[] getPossibleCandidates()
+        +Candidate[] getBlockedCandidates()
+        +Ballot[] getBallots()
+    }
+
+    class Member <<value object>> {
+        #User user
+        Permission[] permissions
+        Ballot ballot
+
+        +changePermissions(Permission[] newPermissions)
+        +changeBallot(Ballot[] newBallot)
+    }
+}
+
+class User <<entity>> {
+    #string email
+    #string fullName
+    #Date createdOn
+    #string token
+    #bytes[] profilePicture
+}
+
+class UserRepository {
+    +User createUser(string name, string email, string token)
+    +inviteUser(string emailAdress)
+    +User getUser(string emailAdress)
+    +User[] findUser(string query)
+}
+
+UserRepository ..> User
+
+class ElectionBoardRepository {
+    +ElectionBoard createElectionBoard(User creator, Date deadline)
+    +ElectionBoard[] findCreatedElectionBoards(User creator)
+    +ElectionBoard[] findMemberElectionBoards(User creator)
+    +ElectionBoard[] findActiveElectionBoards(User creator)
+}
+
+ElectionBoardRepository ..> ElectionBoard
+
+Ballot <|- - Ranking
+Outcome <|- - Ranking
+
+Member *- -> "1" Permission
+Member *- -> "1" Ballot
+Member o- -> "1" User
+
+Ranking o- -> "*" Candidate
+
+ElectionBoard o- -> "*" Member : members
+ElectionBoard o- -> "1" Member : creator
+ElectionBoard *- -> "*" Candidate
+ElectionBoard *- -> "1" Outcome
+
+abstract class CountingStrategy {
+    +Outcome generateOutcome(Ballot[] election)
+}
+
+class SchulzeService
+
+SchulzeService <|- - CountingStrategy
+
+CountingStrategy ..> Outcome
+
+@enduml
+
+PlantUML version 1.2021.7(Sun May 23 14:40:07 CEST 2021)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

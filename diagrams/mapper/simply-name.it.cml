@@ -1,0 +1,22 @@
+import "./SimplyNameItDomain.cml"
+import "./ElectionContext.cml"
+import "./IdentityAccessContext.cml"
+
+ContextMap SimplyNameItMap {
+    type SYSTEM_LANDSCAPE
+    state TO_BE
+    contains IdentityAccessContext
+    contains ElectionContext
+    contains FirebaseContext
+
+    IdentityAccessContext [U, S]->[D, C] ElectionContext
+
+    FirebaseContext [U]->[D, ACL] IdentityAccessContext {
+        implementationTechnology = "Firebase SDK"
+    }
+}
+
+BoundedContext FirebaseContext {
+    type APPLICATION
+}
+

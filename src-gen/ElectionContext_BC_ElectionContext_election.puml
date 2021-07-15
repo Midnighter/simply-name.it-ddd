@@ -1,0 +1,98 @@
+@startuml
+
+skinparam componentStyle uml2
+
+package election {
+	package "'Board' Aggregate" <<Rectangle>> {
+		class Board <<(A,#fffab8) Aggregate Root>> {
+			datetime deadline
+			BoardId id
+			Layout layout
+			Owner creator
+			List<Member> members
+			List<Candidate> candidates
+			Result result
+			boolean isLocked()
+			void addMember(Member member)
+			void removeMember(Member member)
+			void addCandidate(Candidate candidate)
+			void blockCandidate(Candidate candidate)
+			List<Candidate> getAvailableCandidates()
+			List<Candidate> getBlockedCandidates()
+		}
+		class BoardId <<(V,DarkSeaGreen) Value Object>> {
+		}
+		class Layout <<(V,DarkSeaGreen) Value Object>> {
+			string title
+			string banner
+			Layout changeTitle(string newTitle)
+			Layout changeBanner(string newBanner)
+		}
+		class Owner <<(V,DarkSeaGreen) Value Object>> {
+			UserId id
+			Profile profile
+			Role role
+			Ballot ballot
+			void changeBallot(Ballot newBallot)
+		}
+		class Member <<(V,DarkSeaGreen) Value Object>> {
+			UserId id
+			Profile profile
+			Role role
+			Ballot ballot
+			void changeRole(Role newRole)
+			void changeBallot(Ballot newBallot)
+		}
+		enum Role {
+			BASIC_MEMBER
+			ADD_CANDIDATES
+			ADD_MEMBERS
+			OWNER
+		}
+		class Ranking <<(V,DarkSeaGreen) Value Object>> {
+			number rank
+			Candidate candidate
+		}
+		class Ballot <<(V,DarkSeaGreen) Value Object>> {
+			List<Ranking> ranking
+		}
+		class Result <<(V,DarkSeaGreen) Value Object>> {
+			List<Ranking> ranking
+		}
+		class Candidate <<(V,DarkSeaGreen) Value Object>> {
+			string name
+			boolean isBlocked
+		}
+		class BallotChanged <<(E,#ff9f4b) Domain Event>> {
+			datetime completedOn
+			Ballot ballot
+		}
+		class ResultService <<(S,DarkSeaGreen) Service>> {
+			Result generate(List<Ballot> election)
+		}
+	}
+}
+Board --> BoardId : id
+Board --> Layout : layout
+Board --> Owner : creator
+Board o-- Member : members
+Board o-- Candidate : candidates
+Board --> Result : result
+Board --> Member : addMember
+Board --> Candidate : addCandidate
+Layout --> Layout : changeTitle
+Owner --> Role : role
+Owner --> Ballot : ballot
+Member --> Role : role
+Member --> Ballot : ballot
+Ranking --> Candidate : candidate
+Ballot o-- Ranking : ranking
+Result o-- Ranking : ranking
+BallotChanged --> Ballot : ballot
+ResultService --> Result : generate
+ResultService --> Ballot : generate
+Owner --|> User
+Member --|> User
+
+
+@enduml

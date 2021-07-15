@@ -1,0 +1,38 @@
+import "./SimplyNameItDomain.cml"
+
+BoundedContext IdentityAccessContext implements IdentityAccessManagement {
+    type SYSTEM
+    domainVisionStatement ""
+    implementationTechnology "JavaScript, Express, Firebase SDK"
+    responsibilities "User"
+    Module user {
+        Aggregate User {
+            Entity User {
+                aggregateRoot
+                - UserId id;
+                - @Account account;
+                - @Profile profile;
+                Repository UserRepository {
+                    @User find(@UserId id);
+                    @User findByEmail(string mail);
+                    List<@User> findCompletionSuggestions(string partial, number limit);
+                    add(@User user);
+                }
+            }
+            ValueObject UserId {
+            }
+            ValueObject Account {
+                string token;
+                string mail;
+                def @Account changeMail(string newMail);
+            }
+            ValueObject Profile {
+                string name;
+                string picture;
+                def @Profile changeName(string newName);
+                def @Profile changePicture(string newPicture);
+            }
+        }
+    }
+}
+
