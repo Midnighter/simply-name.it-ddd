@@ -1,0 +1,92 @@
+@startuml BallotChangedEventThreeTier
+
+!include <cloudinsight/singlePage>
+
+!theme sketchy-outline
+skinparam BackgroundColor white
+
+actor "//Beth Smith//" as Beth
+
+box Presentation #DDCC77
+participant "<$singlePage>\nReact PWA" as React
+end box
+
+box Data #66c2a5
+boundary "Express ballotsRouter" as HTTP
+end box
+
+box Application #8da0cb
+participant ballotsController
+end box
+
+box Data #66c2a5
+boundary "Knex.js" as Knex
+end box
+
+database MySQL
+
+Beth -> React : drag & drop Candidate
+React -> React : Show spinner
+
+React -> HTTP : POST \n/api/boards/:boardId/members/:userId/ballots
+activate HTTP
+HTTP -> ballotsController : {\n  boardId,\n  userId,\n  candidates,\n  occuredOn\n} 
+
+activate ballotsController
+
+ballotsController -> Knex: await knex
+activate Knex
+Knex -> MySQL : SELECT COUNT(boardId) \nFROM members \nWHERE boardId = ? \nAND updatedOn > ? \n(boardId, occuredOn)
+activate MySQL
+note right
+All these queries __must__ occur
+in a single transaction.
+end note
+Knex <- MySQL : Rows
+
+ballotsController <- Knex : result
+
+alt result > 0
+
+    HTTP <- ballotsController : {error: "event is outdated"}
+    React <- HTTP : 409 Conflict
+    React -> React : Remove spinner \nDisplay error? Ignore?
+
+else result === 0
+
+    ballotsController -> Knex: await knex
+    Knex -> MySQL : SELECT * \nFROM candidates \nWHERE boardId = ? \nAND userId = ? \nAND candidateId IN (...) \n(boardId, userId, candidates)
+    note right
+        Query could lead to error.
+    end note
+    Knex <- MySQL : Rows
+    ballotsController <- Knex : result
+
+    ballotsController -> Knex: await knex
+    Knex -> MySQL : UPDATE candidates \nSET ... \nWHERE ...
+    note right
+        Query could lead to error.
+    end note
+    Knex <- MySQL : Rows
+    ballotsController <- Knex : result
+
+    ballotsController -> Knex: await knex
+    Knex -> MySQL : UPDATE members\nSET updatedOn = ? \nWHERE boardId = ? \nAND userId = ? \n (occuredOn, boardId, userId)
+    note right
+        Query could lead to error.
+    end note
+    Knex <- MySQL : Rows
+    deactivate MySQL
+    ballotsController <- Knex : result
+    deactivate Knex
+
+    HTTP <- ballotsController : null
+    deactivate ballotsController
+
+    React <- HTTP: 201 No Content
+    deactivate HTTP
+    React -> React : Remove spinner \nShow check mark
+
+end
+
+@enduml

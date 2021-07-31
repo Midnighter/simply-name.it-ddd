@@ -1,0 +1,105 @@
+@startuml BallotChangedEventDomainDrivenDesign
+
+!include <cloudinsight/singlePage>
+
+!theme sketchy-outline
+skinparam BackgroundColor white
+
+actor "//Beth Smith//" as Beth
+
+box Presentation #DDCC77
+participant "<$singlePage>\nReact PWA" as React
+end box
+
+box Infrastructure #66c2a5
+boundary "HTTP Port\nExpress Adapter\nballotsRouter" as HTTP
+end box
+
+box Application #8da0cb
+participant ballotsController
+end box
+
+box Domain #fc8d62
+entity MemberService
+entity BallotChangedEventService
+entity MemberRepository
+end box
+
+box Infrastructure #66c2a5
+boundary "SQL Port\nKnex.js Adapter" as Knex
+end box
+
+database MySQL
+
+Beth -> React : drag & drop Candidate
+React -> React : Show spinner
+
+React -> HTTP : POST \n/api/boards/:boardId/members/:userId/ballots
+activate HTTP
+HTTP -> ballotsController : {\n  boardId,\n  userId,\n  candidates,\n  occuredOn\n} 
+
+activate ballotsController
+
+ballotsController -> ballotsController : const event = new BallotChangedEvent\n(boardId, userId, candidates, occuredOn)
+
+ballotsController -> MemberService : .changeBallot(event)
+activate MemberService
+
+MemberService -> BallotChangedEventService : .isLatest(event)
+
+BallotChangedEventService -> Knex: await knex
+activate Knex
+Knex -> MySQL : SELECT ...
+activate MySQL
+Knex <- MySQL : Rows
+
+BallotChangedEventService <- Knex : result
+MemberService <- BallotChangedEventService : true/false
+
+alt false
+
+    ballotsController <- MemberService : throw new Error
+    HTTP <- ballotsController : {error: "event is outdated"}
+    React <- HTTP : 409 Conflict
+    React -> React : Remove spinner \nDisplay error? Ignore?
+
+else true
+
+    MemberService -> MemberRepository : .findOfId(event.memberId)
+    activate MemberRepository
+    MemberRepository -> Knex: await knex
+    Knex -> MySQL : SELECT ...
+    Knex <- MySQL : Rows
+    MemberRepository <- Knex : result
+    MemberService <- MemberRepository : member
+
+    MemberService <- MemberService : member.ballot = event.ballot
+    MemberService -> MemberRepository : .save(member)
+    MemberRepository -> Knex: await knex
+    Knex -> MySQL : UPDATE candidates ...
+    Knex <- MySQL : Rows
+    MemberRepository <- Knex : result
+
+    MemberRepository -> Knex: await knex
+    Knex -> MySQL : UPDATE members ...
+    Knex <- MySQL : Rows
+    deactivate MySQL
+    MemberRepository <- Knex : result
+    deactivate Knex
+
+    MemberService <- MemberRepository : null
+    deactivate MemberRepository
+
+    ballotsController <- MemberService : null
+    deactivate MemberService
+
+    HTTP <- ballotsController : null
+    deactivate ballotsController
+
+    React <- HTTP: 201 No Content
+    deactivate HTTP
+    React -> React : Remove spinner \nShow check mark
+
+end
+
+@enduml
