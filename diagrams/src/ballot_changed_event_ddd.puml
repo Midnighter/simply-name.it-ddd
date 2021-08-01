@@ -34,7 +34,7 @@ database MySQL
 Beth -> React : drag & drop Candidate
 React -> React : Show spinner
 
-React -> HTTP : POST \n/api/boards/:boardId/members/:userId/ballots
+React -> HTTP : PUT \n/api/boards/:boardId/members/:userId/ballots
 activate HTTP
 HTTP -> ballotsController : {\n  boardId,\n  userId,\n  candidates,\n  occuredOn\n} 
 
