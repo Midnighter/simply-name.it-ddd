@@ -1,0 +1,119 @@
+
+@startuml UseCase
+
+!theme sketchy-outline
+skinparam BackgroundColor white
+
+left to right direction
+
+actor User
+actor Member
+actor Owner
+
+package simply-name.it {
+
+    usecase "Sign up" as SignUp
+    note right
+        POST /api/users
+    end note
+    usecase "Delete account" as DeleteAccount
+    note right
+        DELETE /api/users/:userId
+    end note
+
+    usecase "Rank candidates" as RankCandidates
+    note right
+        PUT /api/boards/:boardId/members/:userId/ballots
+        (?)
+    end note
+    usecase "Create new candidate" as CreateCandidate
+    note right
+        POST /api/boards/:boardId/candidates
+    end note
+    usecase "Delete candidate" as DeleteCandidate
+    note right
+        DELETE /api/boards/:boardId/candidates/:candidateId
+    end note
+
+    usecase "Create new board" as CreateBoard
+    note right
+        POST /api/boards
+    end note
+    usecase "View joined boards" as ViewJoined
+    note right
+        GET /api/users/:userId/boards?role=member
+        (?)
+    end note
+    usecase "View owned boards" as ViewOwned
+    note right
+        GET /api/users/:userId/boards?role=owner
+        (?)
+    end note
+    usecase "Edit board" as EditBoard
+    note right
+        PUT /api/boards/:boardId
+    end note
+    usecase "Leave board" as LeaveBoard
+    note right
+        DELETE /api/boards/:boardId/members/:userId
+    end note
+    usecase "Delete board" as DeleteBoard
+    note right
+        DELETE /api/boards/:boardId
+    end note
+
+    usecase "Invite member to board" as InviteMember
+    note right
+        POST /api/boards/:boardId/members
+    end note
+    usecase "Remove member from board" as RemoveMember
+    note right
+        DELETE /api/boards/:boardId/members/:userId
+    end note
+    usecase "View members" as ViewMembers
+    note right
+        GET /api/boards/:boardId/members
+    end note
+    usecase "Search for adding member" as SearchMember
+    note right
+        GET /api/users/search
+    end note
+
+    usecase "View result" as ViewResult
+    note right
+        GET /api/boards/:boardId/result
+    end note
+}
+
+User -- SignUp
+User -- DeleteAccount
+
+User <|-- Member
+User <|-- Owner
+
+Member -- ViewJoined
+Member -- LeaveBoard
+
+Member -- RankCandidates
+
+Member -- ViewMembers
+
+Member -- ViewResult
+
+Owner -- RankCandidates
+Owner -- CreateCandidate
+Owner -- DeleteCandidate
+
+Owner -- ViewOwned
+Owner -- CreateBoard
+Owner -- EditBoard
+Owner -- DeleteBoard
+
+Owner -- InviteMember
+Owner -- RemoveMember
+Owner -- ViewMembers
+Owner -- SearchMember
+
+Owner -- ViewResult
+
+@enduml
