@@ -1,5 +1,4 @@
-
-@startuml UseCase
+@startuml use_case
 
 !theme sketchy-outline
 skinparam BackgroundColor white
@@ -23,56 +22,61 @@ package simply-name.it {
 
     usecase "Rank candidates" as RankCandidates
     note right
-        PUT /api/boards/:boardId/members/:userId/ballots
-        (?)
+        PUT /api/users/:userId/boards/:boardId/members/:userId/ballots
     end note
     usecase "Create new candidate" as CreateCandidate
     note right
-        POST /api/boards/:boardId/candidates
+        POST /api/users/:userId/boards/:boardId/candidates
     end note
     usecase "Delete candidate" as DeleteCandidate
     note right
-        DELETE /api/boards/:boardId/candidates/:candidateId
+        DELETE /api/users/:userId/boards/:boardId/candidates/:candidateId
     end note
 
     usecase "Create new board" as CreateBoard
     note right
-        POST /api/boards
+        POST /api/users/:userId/boards
     end note
     usecase "View joined boards" as ViewJoined
     note right
-        GET /api/users/:userId/boards?role=member
-        (?)
+        GET /api/users/:userId/boards
+
+        The returned array of boards
+        should each contain a field 'role'
+        that the frontend can filter for 'member'.
     end note
     usecase "View owned boards" as ViewOwned
     note right
-        GET /api/users/:userId/boards?role=owner
-        (?)
+        GET /api/users/:userId/boards
+
+        The returned array of boards
+        should each contain a field 'role'
+        that the frontend can filter for 'owner'.
     end note
     usecase "Edit board" as EditBoard
     note right
-        PUT /api/boards/:boardId
+        PUT /api/users/:userId/boards/:boardId
     end note
     usecase "Leave board" as LeaveBoard
     note right
-        DELETE /api/boards/:boardId/members/:userId
+        DELETE /api/users/:userId/boards/:boardId/members/:userId
     end note
     usecase "Delete board" as DeleteBoard
     note right
-        DELETE /api/boards/:boardId
+        DELETE /api/users/:userId/boards/:boardId
     end note
 
     usecase "Invite member to board" as InviteMember
     note right
-        POST /api/boards/:boardId/members
+        POST /api/users/:userId/boards/:boardId/members
     end note
     usecase "Remove member from board" as RemoveMember
     note right
-        DELETE /api/boards/:boardId/members/:userId
+        DELETE /api/users/:userId/boards/:boardId/members/:userId
     end note
     usecase "View members" as ViewMembers
     note right
-        GET /api/boards/:boardId/members
+        GET /api/users/:userId/boards/:boardId/members
     end note
     usecase "Search for adding member" as SearchMember
     note right
@@ -81,7 +85,7 @@ package simply-name.it {
 
     usecase "View result" as ViewResult
     note right
-        GET /api/boards/:boardId/result
+        GET /api/users/:userId/boards/:boardId/result
     end note
 }
 
