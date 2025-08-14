@@ -31,21 +31,22 @@ package election {
 		class Owner <<(V,DarkSeaGreen) Value Object>> {
 			UserId id
 			Profile profile
-			Role role
+			MemberRole role
 			Ballot ballot
 			void changeBallot(Ballot newBallot)
 		}
 		class Member <<(V,DarkSeaGreen) Value Object>> {
 			UserId id
 			Profile profile
-			Role role
+			MemberRole role
 			Ballot ballot
-			void changeRole(Role newRole)
+			void changeRole(MemberRole newRole)
 			void changeBallot(Ballot newBallot)
 		}
-		enum Role {
-			BASIC_MEMBER
+		enum MemberRole {
+			BASIC
 			ADD_CANDIDATES
+			BLOCK_CANDIDATES
 			ADD_MEMBERS
 			OWNER
 		}
@@ -64,7 +65,7 @@ package election {
 			boolean isBlocked
 		}
 		class BallotChanged <<(E,#ff9f4b) Domain Event>> {
-			datetime completedOn
+			datetime changedOn
 			Ballot ballot
 		}
 		class ResultService <<(S,DarkSeaGreen) Service>> {
@@ -81,9 +82,9 @@ Board --> Result : result
 Board --> Member : addMember
 Board --> Candidate : addCandidate
 Layout --> Layout : changeTitle
-Owner --> Role : role
+Owner --> MemberRole : role
 Owner --> Ballot : ballot
-Member --> Role : role
+Member --> MemberRole : role
 Member --> Ballot : ballot
 Ranking --> Candidate : candidate
 Ballot o-- Ranking : ranking

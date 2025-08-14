@@ -22,12 +22,12 @@ BoundedContext IdentityAccessContext implements IdentityAccessManagement {
             ValueObject UserId {
             }
             ValueObject Account {
-                string token;
+                string firebaseUId;
                 string mail;
                 def @Account changeMail(string newMail);
             }
             ValueObject Profile {
-                string name;
+                string fullName;
                 string picture;
                 def @Profile changeName(string newName);
                 def @Profile changePicture(string newPicture);

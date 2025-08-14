@@ -5,9 +5,7 @@ skinparam componentStyle uml2
 component [IdentityAccessContext]
 component [ElectionContext]
 
-interface "Customer-Supplier" as ElectionContext_to_IdentityAccessContext
-[IdentityAccessContext] --> ElectionContext_to_IdentityAccessContext : Supplier
-ElectionContext_to_IdentityAccessContext <.. [ElectionContext] : Customer 
+[IdentityAccessContext]<-->[ElectionContext] : Shared Kernel
 
 
 

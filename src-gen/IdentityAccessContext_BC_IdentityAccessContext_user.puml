@@ -12,12 +12,12 @@ package user {
 		class UserId <<(V,DarkSeaGreen) Value Object>> {
 		}
 		class Account <<(V,DarkSeaGreen) Value Object>> {
-			string token
+			string firebaseUId
 			string mail
 			Account changeMail(string newMail)
 		}
 		class Profile <<(V,DarkSeaGreen) Value Object>> {
-			string name
+			string fullName
 			string picture
 			Profile changeName(string newName)
 			Profile changePicture(string newPicture)

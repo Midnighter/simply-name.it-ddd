@@ -7,7 +7,7 @@ ContextMap SimplyNameItMap {
     contains IdentityAccessContext
     contains ElectionContext
 
-    IdentityAccessContext [U, S]->[D, C] ElectionContext
+    IdentityAccessContext [SK]<->[SK] ElectionContext
 }
 
 BoundedContext ElectionContext implements Elections {
@@ -49,21 +49,22 @@ BoundedContext ElectionContext implements Elections {
             ValueObject Owner extends User {
                 - @UserId id;
                 - @Profile profile;
-                - @Role role
+                - @MemberRole role
                 - @Ballot ballot
                 def void changeBallot(@Ballot newBallot);
             }
             ValueObject Member extends User {
                 - @UserId id;
                 - @Profile profile;
-                - @Role role
+                - @MemberRole role
                 - @Ballot ballot
-                def void changeRole(@Role newRole);
+                def void changeRole(@MemberRole newRole);
                 def void changeBallot(@Ballot newBallot);
             }
-            enum Role {
-                BASIC_MEMBER,
+            enum MemberRole {
+                BASIC,
                 ADD_CANDIDATES,
+                BLOCK_CANDIDATES,
                 ADD_MEMBERS,
                 OWNER
             }
@@ -86,7 +87,7 @@ BoundedContext ElectionContext implements Elections {
             }
             DomainEvent BallotChanged {
                 - @Ballot ballot
-                datetime completedOn
+                datetime changedOn
             }
         }
     }

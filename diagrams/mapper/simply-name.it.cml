@@ -9,9 +9,13 @@ ContextMap SimplyNameItMap {
     contains ElectionContext
     contains FirebaseContext
 
-    IdentityAccessContext [U, S]->[D, C] ElectionContext
+    IdentityAccessContext [SK]<->[SK] ElectionContext
 
     FirebaseContext [U]->[D, ACL] IdentityAccessContext {
+        implementationTechnology = "Firebase SDK"
+    }
+
+    FirebaseContext [U]->[D, ACL] ElectionContext {
         implementationTechnology = "Firebase SDK"
     }
 }
